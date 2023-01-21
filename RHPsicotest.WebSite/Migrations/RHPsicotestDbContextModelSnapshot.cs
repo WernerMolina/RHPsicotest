@@ -19,6 +19,37 @@ namespace RHPsicotest.WebSite.Migrations
                 .HasAnnotation("Relational:MaxIdentifierLength", 128)
                 .HasAnnotation("ProductVersion", "5.0.0");
 
+            modelBuilder.Entity("RHPsicotest.WebSite.Models.EmailUser", b =>
+                {
+                    b.Property<int>("IdUser")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int")
+                        .UseIdentityColumn();
+
+                    b.Property<string>("Email")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<int>("IdPuesto")
+                        .HasColumnType("int");
+
+                    b.Property<int>("IdRole")
+                        .HasColumnType("int");
+
+                    b.Property<string>("Password")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<DateTime>("RegistrationDate")
+                        .HasColumnType("datetime2");
+
+                    b.HasKey("IdUser");
+
+                    b.HasIndex("IdPuesto");
+
+                    b.HasIndex("IdRole");
+
+                    b.ToTable("EmailUser");
+                });
+
             modelBuilder.Entity("RHPsicotest.WebSite.Models.Permission", b =>
                 {
                     b.Property<int>("IdPermission")
@@ -191,8 +222,27 @@ namespace RHPsicotest.WebSite.Migrations
                             Email = "Wm25@gmail.com",
                             Name = "Werner Molina",
                             Password = "827ccb0eea8a706c4c34a16891f84e7b",
-                            RegistrationDate = new DateTime(2023, 1, 17, 0, 0, 0, 0, DateTimeKind.Local)
+                            RegistrationDate = new DateTime(2023, 1, 20, 0, 0, 0, 0, DateTimeKind.Local)
                         });
+                });
+
+            modelBuilder.Entity("RHPsicotest.WebSite.Models.EmailUser", b =>
+                {
+                    b.HasOne("RHPsicotest.WebSite.Models.Stall", "Stall")
+                        .WithMany("EmailUsers")
+                        .HasForeignKey("IdPuesto")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.HasOne("RHPsicotest.WebSite.Models.Role", "Role")
+                        .WithMany("EmailUsers")
+                        .HasForeignKey("IdRole")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("Role");
+
+                    b.Navigation("Stall");
                 });
 
             modelBuilder.Entity("RHPsicotest.WebSite.Models.Permission_Role", b =>
@@ -240,9 +290,16 @@ namespace RHPsicotest.WebSite.Migrations
 
             modelBuilder.Entity("RHPsicotest.WebSite.Models.Role", b =>
                 {
+                    b.Navigation("EmailUsers");
+
                     b.Navigation("Permissions");
 
                     b.Navigation("Users");
+                });
+
+            modelBuilder.Entity("RHPsicotest.WebSite.Models.Stall", b =>
+                {
+                    b.Navigation("EmailUsers");
                 });
 
             modelBuilder.Entity("RHPsicotest.WebSite.Models.User", b =>

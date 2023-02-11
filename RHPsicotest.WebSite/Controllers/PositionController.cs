@@ -8,29 +8,29 @@ using System;
 
 namespace RHPsicotest.WebSite.Controllers
 {
-    public class StallController : Controller
+    public class PositionController : Controller
     {
-        private readonly IStallRepository stallRepository;
+        private readonly IPositionRepository positionRepository;
 
-        public StallController(IStallRepository stallRepository)
+        public PositionController(IPositionRepository positionRepository)
         {
-            this.stallRepository = stallRepository;
+            this.positionRepository = positionRepository;
         }
 
         [Route("/Puestos")]
         public async Task<IActionResult> Index()
         {
-            IEnumerable<Stall> stalls = await stallRepository.GetAllStalls();
+            IEnumerable<Position> positions = await positionRepository.GetAllPositions();
 
-            return View(stalls);
+            return View(positions);
         }
 
         [Route("/Puesto/Detalles/{id:int}")]
         public async Task<IActionResult> Details(int id)
         {
-            Stall stall = await stallRepository.GetStall(id);
+            Position position = await positionRepository.GetPosition(id);
 
-            return View(stall);
+            return View(position);
         }
 
         [HttpGet]
@@ -42,21 +42,21 @@ namespace RHPsicotest.WebSite.Controllers
 
         [HttpPost]
         [Route("/Puesto/Crear")]
-        public async Task<IActionResult> Create(Stall _stall)
+        public async Task<IActionResult> Create(Position _position)
         {
             try
             {
                 if (ModelState.IsValid)
                 {
-                    Stall stall = await stallRepository.AddStall(_stall);
+                    Position position = await positionRepository.AddPosition(_position);
 
-                    if (stall != null)
+                    if (position != null)
                     {
-                        return RedirectToAction("Index", "Stall");
+                        return RedirectToAction("Index", "Position");
                     }
                 }
 
-                return View(_stall);
+                return View(_position);
             }
             catch (Exception ex)
             {
@@ -68,28 +68,28 @@ namespace RHPsicotest.WebSite.Controllers
         [Route("/Puesto/Editar/{id:int}")]
         public async Task<IActionResult> Edit(int id)
         {
-            Stall stall = await stallRepository.GetStall(id);
+            Position position = await positionRepository.GetPosition(id);
 
-            return View(stall);
+            return View(position);
         }
 
         [HttpPost]
         [Route("/Puesto/Editar/{id:int}")]
-        public async Task<IActionResult> Edit(Stall stall, int id)
+        public async Task<IActionResult> Edit(Position position, int id)
         {
             try
             {
                 if (ModelState.IsValid)
                 {
-                    bool result = await stallRepository.UpdateStall(stall);
+                    bool result = await positionRepository.UpdatePosition(position);
 
                     if (result)
                     {
-                        return RedirectToAction("Index", "Stall");
+                        return RedirectToAction("Index", "Position");
                     }
                 }
 
-                return View(stall);
+                return View(position);
             }
             catch (Exception ex)
             {
@@ -101,9 +101,9 @@ namespace RHPsicotest.WebSite.Controllers
         [Route("/Puesto/Eliminar/{id:int}")]
         public async Task<IActionResult> Delete(int id)
         {
-            Stall stall = await stallRepository.GetStall(id);
+            Position position = await positionRepository.GetPosition(id);
 
-            return View(stall);
+            return View(position);
         }
 
         [HttpPost]
@@ -112,11 +112,11 @@ namespace RHPsicotest.WebSite.Controllers
         {
             try
             {
-                bool result = await stallRepository.DeleteStall(id);
+                bool result = await positionRepository.DeletePosition(id);
 
                 if (result)
                 {
-                    return RedirectToAction("Index", "Stall");
+                    return RedirectToAction("Index", "Position");
                 }
 
                 return View();

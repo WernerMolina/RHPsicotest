@@ -6,18 +6,19 @@ using System.ComponentModel.DataAnnotations.Schema;
 
 namespace RHPsicotest.WebSite.Models
 {
-    [Table("Stall")]
-    public class Stall
+    [Table("Position")]
+    public class Position
     {
         [Key]
-        public int IdStall { get; set; }
+        public int IdPosition { get; set; }
+
         public int IdTest { get; set; }
 
         [Display(Name = "Puesto")]
-        public string StallName { get; set; }
+        public string PositionName { get; set; }
 
         [Display(Name = "Puesto Superior")]
-        public string StallHigher { get; set; }
+        public string PositionHigher { get; set; }
 
         [Display(Name = "Departamento")]
         public string Department { get; set; }
@@ -26,11 +27,10 @@ namespace RHPsicotest.WebSite.Models
         public DateTime CreationDate { get; set; } = DateTime.Now;
 
         [ForeignKey(nameof(IdTest))]
-        [InverseProperty(nameof(Models.Test.Stalls))]
+        [InverseProperty(nameof(Models.Test.Positions))]
         public virtual Test Test { get; set; }
 
-
-        [InverseProperty(nameof(Candidate.Stall))]
-        public IEnumerable<Candidate> EmailUsers { get; set; }
+        [InverseProperty(nameof(Candidate.Position))]
+        public IEnumerable<Candidate> Candidates { get; set; }
     }
 }

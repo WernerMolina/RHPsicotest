@@ -10,8 +10,8 @@ using RHPsicotest.WebSite.Data;
 namespace RHPsicotest.WebSite.Migrations
 {
     [DbContext(typeof(RHPsicotestDbContext))]
-    [Migration("20230209194655_DataMigration")]
-    partial class DataMigration
+    [Migration("20230317193000_NewMigration")]
+    partial class NewMigration
     {
         protected override void BuildTargetModel(ModelBuilder modelBuilder)
         {
@@ -40,10 +40,7 @@ namespace RHPsicotest.WebSite.Migrations
                     b.Property<string>("Password")
                         .HasColumnType("nvarchar(max)");
 
-                    b.Property<DateTime>("RegistrationDate")
-                        .HasColumnType("datetime2");
-
-                    b.Property<string>("Username")
+                    b.Property<string>("RegistrationDate")
                         .HasColumnType("nvarchar(max)");
 
                     b.HasKey("IdCandidate");
@@ -62,8 +59,7 @@ namespace RHPsicotest.WebSite.Migrations
                             IdPosition = 1,
                             IdRole = 3,
                             Password = "TW15",
-                            RegistrationDate = new DateTime(2023, 2, 9, 0, 0, 0, 0, DateTimeKind.Local),
-                            Username = "WerMolina"
+                            RegistrationDate = "17/03/2023 01:29 PM"
                         });
                 });
 
@@ -75,73 +71,60 @@ namespace RHPsicotest.WebSite.Migrations
                         .UseIdentityColumn();
 
                     b.Property<string>("AcademicTraining")
-                        .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
+                    b.Property<byte>("Age")
+                        .HasColumnType("tinyint");
+
                     b.Property<string>("Certificate")
-                        .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
                     b.Property<string>("CivilStatus")
-                        .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
                     b.Property<string>("Country")
-                        .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
                     b.Property<byte[]>("CurriculumVitae")
-                        .IsRequired()
                         .HasColumnType("varbinary(max)");
 
                     b.Property<string>("DUI")
-                        .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
-                    b.Property<DateTime>("DateOfBirth")
-                        .HasColumnType("datetime2");
-
                     b.Property<string>("Department")
-                        .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
                     b.Property<string>("Direction")
-                        .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
                     b.Property<string>("Email")
-                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("EvaluationDate")
                         .HasColumnType("nvarchar(max)");
 
                     b.Property<string>("Gender")
-                        .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
                     b.Property<int>("IdCandidate")
                         .HasColumnType("int");
 
                     b.Property<string>("LandlineNumber")
-                        .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
                     b.Property<string>("Lastnames")
-                        .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
                     b.Property<string>("MovilePhoneNumber")
-                        .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
                     b.Property<string>("Municipality")
-                        .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
                     b.Property<string>("Names")
-                        .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
                     b.Property<string>("Position")
-                        .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
                     b.HasKey("IdExpedient");
@@ -159,7 +142,10 @@ namespace RHPsicotest.WebSite.Migrations
                         .HasColumnType("int")
                         .UseIdentityColumn();
 
-                    b.Property<string>("NameFactor")
+                    b.Property<string>("DescriptionFactor")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("FactorName")
                         .HasColumnType("nvarchar(max)");
 
                     b.HasKey("IdFactor");
@@ -170,47 +156,56 @@ namespace RHPsicotest.WebSite.Migrations
                         new
                         {
                             IdFactor = 1,
-                            NameFactor = "Ascendencia"
+                            DescriptionFactor = "Ascendencia: Rasgo que se refiere a la dominancia e iniciativa en situaciones de grupo.",
+                            FactorName = "Asc."
                         },
                         new
                         {
                             IdFactor = 2,
-                            NameFactor = "Responsabilidad"
+                            DescriptionFactor = "Responsabilidad: Rasgo que alude a la constancia y perseverancia en las tareas propuestas.",
+                            FactorName = "Resp."
                         },
                         new
                         {
                             IdFactor = 3,
-                            NameFactor = "Estabilidad Emocional"
+                            DescriptionFactor = "Estabilidad Emocional: Rasgo que refleja la ausencia de hipersensibilidad, ansiedad y tensión nerviosa.",
+                            FactorName = "Estab."
                         },
                         new
                         {
                             IdFactor = 4,
-                            NameFactor = "Sociabilidad"
+                            DescriptionFactor = "Sociabilidad: Rasgo que facilita el trato con los demás.",
+                            FactorName = "Soc."
                         },
                         new
                         {
                             IdFactor = 5,
-                            NameFactor = "Cautela"
+                            DescriptionFactor = "Cautela: Es el tipo de conducta caracterizada por prever las situaciones o efectos de una decisión antes de actuar.",
+                            FactorName = "Caut."
                         },
                         new
                         {
                             IdFactor = 6,
-                            NameFactor = "Originalidad"
+                            DescriptionFactor = "Originalidad: Rango de conducta que se manifiesta por la búsqueda de autenticidad en todo lo que hace.",
+                            FactorName = "Orig."
                         },
                         new
                         {
                             IdFactor = 7,
-                            NameFactor = "Comprension"
+                            DescriptionFactor = "Comprensión: Grado en el cual somos capaces de interpretar o asimilar acontecimientos y hechos particulares o de la vida diaria.",
+                            FactorName = "Comp."
                         },
                         new
                         {
                             IdFactor = 8,
-                            NameFactor = "Vitalidad"
+                            DescriptionFactor = "Vitalidad: Se dice de la energía psíquica o física que se agrega a cada actividad que se emprende.",
+                            FactorName = "Vital."
                         },
                         new
                         {
                             IdFactor = 9,
-                            NameFactor = "Autoestima"
+                            DescriptionFactor = "Autoestima: Es la valoración positiva o negativa que uno hace de sí mismo.",
+                            FactorName = "Autoest."
                         });
                 });
 
@@ -295,14 +290,11 @@ namespace RHPsicotest.WebSite.Migrations
                         .HasColumnType("int")
                         .UseIdentityColumn();
 
-                    b.Property<DateTime>("CreationDate")
-                        .HasColumnType("datetime2");
+                    b.Property<string>("CreationDate")
+                        .HasColumnType("nvarchar(max)");
 
                     b.Property<string>("Department")
                         .HasColumnType("nvarchar(max)");
-
-                    b.Property<int>("IdTest")
-                        .HasColumnType("int");
 
                     b.Property<string>("PositionHigher")
                         .HasColumnType("nvarchar(max)");
@@ -312,82 +304,25 @@ namespace RHPsicotest.WebSite.Migrations
 
                     b.HasKey("IdPosition");
 
-                    b.HasIndex("IdTest");
-
                     b.ToTable("Position");
 
                     b.HasData(
                         new
                         {
                             IdPosition = 1,
-                            CreationDate = new DateTime(2023, 2, 9, 0, 0, 0, 0, DateTimeKind.Local),
+                            CreationDate = "17/03/2023 01:29 PM",
                             Department = "Tecnología de la Información",
-                            IdTest = 1,
                             PositionHigher = "Encargado de IT",
                             PositionName = "Desarrollador IT"
                         },
                         new
                         {
                             IdPosition = 2,
-                            CreationDate = new DateTime(2023, 2, 9, 0, 0, 0, 0, DateTimeKind.Local),
+                            CreationDate = "17/03/2023 01:29 PM",
                             Department = "Ventas",
-                            IdTest = 1,
                             PositionHigher = "Gerente Comercial",
                             PositionName = "Asesor de Venta"
                         });
-                });
-
-            modelBuilder.Entity("RHPsicotest.WebSite.Models.Question", b =>
-                {
-                    b.Property<int>("IdQuestion")
-                        .ValueGeneratedOnAdd()
-                        .HasColumnType("int")
-                        .UseIdentityColumn();
-
-                    b.Property<int>("IdTest")
-                        .HasColumnType("int");
-
-                    b.Property<string>("OptionA")
-                        .HasColumnType("nvarchar(max)");
-
-                    b.Property<string>("OptionB")
-                        .HasColumnType("nvarchar(max)");
-
-                    b.Property<string>("OptionC")
-                        .HasColumnType("nvarchar(max)");
-
-                    b.Property<string>("OptionD")
-                        .HasColumnType("nvarchar(max)");
-
-                    b.Property<byte>("QuestionNumber")
-                        .HasColumnType("tinyint");
-
-                    b.HasKey("IdQuestion");
-
-                    b.HasIndex("IdTest");
-
-                    b.ToTable("Question");
-                });
-
-            modelBuilder.Entity("RHPsicotest.WebSite.Models.Response", b =>
-                {
-                    b.Property<int>("IdFactor")
-                        .HasColumnType("int");
-
-                    b.Property<int>("IdQuestion")
-                        .HasColumnType("int");
-
-                    b.Property<string>("Correct")
-                        .HasColumnType("nvarchar(max)");
-
-                    b.Property<string>("Incorrect")
-                        .HasColumnType("nvarchar(max)");
-
-                    b.HasKey("IdFactor", "IdQuestion");
-
-                    b.HasIndex("IdQuestion");
-
-                    b.ToTable("Response");
                 });
 
             modelBuilder.Entity("RHPsicotest.WebSite.Models.Result", b =>
@@ -397,6 +332,9 @@ namespace RHPsicotest.WebSite.Migrations
 
                     b.Property<int>("IdFactor")
                         .HasColumnType("int");
+
+                    b.Property<string>("Description")
+                        .HasColumnType("nvarchar(max)");
 
                     b.Property<byte>("Percentile")
                         .HasColumnType("tinyint");
@@ -490,6 +428,21 @@ namespace RHPsicotest.WebSite.Migrations
                         });
                 });
 
+            modelBuilder.Entity("RHPsicotest.WebSite.Models.Test_Position", b =>
+                {
+                    b.Property<int>("IdTest")
+                        .HasColumnType("int");
+
+                    b.Property<int>("IdPosition")
+                        .HasColumnType("int");
+
+                    b.HasKey("IdTest", "IdPosition");
+
+                    b.HasIndex("IdPosition");
+
+                    b.ToTable("Test_Position");
+                });
+
             modelBuilder.Entity("RHPsicotest.WebSite.Models.User", b =>
                 {
                     b.Property<int>("IdUser")
@@ -506,8 +459,8 @@ namespace RHPsicotest.WebSite.Migrations
                     b.Property<string>("Password")
                         .HasColumnType("nvarchar(max)");
 
-                    b.Property<DateTime>("RegistrationDate")
-                        .HasColumnType("datetime2");
+                    b.Property<string>("RegistrationDate")
+                        .HasColumnType("nvarchar(max)");
 
                     b.HasKey("IdUser");
 
@@ -520,7 +473,7 @@ namespace RHPsicotest.WebSite.Migrations
                             Email = "Wm25@gmail.com",
                             Name = "Werner Molina",
                             Password = "827ccb0eea8a706c4c34a16891f84e7b",
-                            RegistrationDate = new DateTime(2023, 2, 9, 0, 0, 0, 0, DateTimeKind.Local)
+                            RegistrationDate = "17/03/2023 01:29 PM"
                         });
                 });
 
@@ -573,47 +526,6 @@ namespace RHPsicotest.WebSite.Migrations
                     b.Navigation("Role");
                 });
 
-            modelBuilder.Entity("RHPsicotest.WebSite.Models.Position", b =>
-                {
-                    b.HasOne("RHPsicotest.WebSite.Models.Test", "Test")
-                        .WithMany("Positions")
-                        .HasForeignKey("IdTest")
-                        .OnDelete(DeleteBehavior.Cascade)
-                        .IsRequired();
-
-                    b.Navigation("Test");
-                });
-
-            modelBuilder.Entity("RHPsicotest.WebSite.Models.Question", b =>
-                {
-                    b.HasOne("RHPsicotest.WebSite.Models.Test", "Test")
-                        .WithMany("Questions")
-                        .HasForeignKey("IdTest")
-                        .OnDelete(DeleteBehavior.Cascade)
-                        .IsRequired();
-
-                    b.Navigation("Test");
-                });
-
-            modelBuilder.Entity("RHPsicotest.WebSite.Models.Response", b =>
-                {
-                    b.HasOne("RHPsicotest.WebSite.Models.Factor", "Factor")
-                        .WithMany("Questions")
-                        .HasForeignKey("IdFactor")
-                        .OnDelete(DeleteBehavior.Cascade)
-                        .IsRequired();
-
-                    b.HasOne("RHPsicotest.WebSite.Models.Question", "Question")
-                        .WithMany("Factors")
-                        .HasForeignKey("IdQuestion")
-                        .OnDelete(DeleteBehavior.Cascade)
-                        .IsRequired();
-
-                    b.Navigation("Factor");
-
-                    b.Navigation("Question");
-                });
-
             modelBuilder.Entity("RHPsicotest.WebSite.Models.Result", b =>
                 {
                     b.HasOne("RHPsicotest.WebSite.Models.Expedient", "Expedient")
@@ -652,6 +564,25 @@ namespace RHPsicotest.WebSite.Migrations
                     b.Navigation("User");
                 });
 
+            modelBuilder.Entity("RHPsicotest.WebSite.Models.Test_Position", b =>
+                {
+                    b.HasOne("RHPsicotest.WebSite.Models.Position", "Position")
+                        .WithMany("Tests")
+                        .HasForeignKey("IdPosition")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.HasOne("RHPsicotest.WebSite.Models.Test", "Test")
+                        .WithMany("Positions")
+                        .HasForeignKey("IdTest")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("Position");
+
+                    b.Navigation("Test");
+                });
+
             modelBuilder.Entity("RHPsicotest.WebSite.Models.Candidate", b =>
                 {
                     b.Navigation("Expedient");
@@ -664,8 +595,6 @@ namespace RHPsicotest.WebSite.Migrations
 
             modelBuilder.Entity("RHPsicotest.WebSite.Models.Factor", b =>
                 {
-                    b.Navigation("Questions");
-
                     b.Navigation("Results");
                 });
 
@@ -677,11 +606,8 @@ namespace RHPsicotest.WebSite.Migrations
             modelBuilder.Entity("RHPsicotest.WebSite.Models.Position", b =>
                 {
                     b.Navigation("Candidates");
-                });
 
-            modelBuilder.Entity("RHPsicotest.WebSite.Models.Question", b =>
-                {
-                    b.Navigation("Factors");
+                    b.Navigation("Tests");
                 });
 
             modelBuilder.Entity("RHPsicotest.WebSite.Models.Role", b =>
@@ -696,8 +622,6 @@ namespace RHPsicotest.WebSite.Migrations
             modelBuilder.Entity("RHPsicotest.WebSite.Models.Test", b =>
                 {
                     b.Navigation("Positions");
-
-                    b.Navigation("Questions");
                 });
 
             modelBuilder.Entity("RHPsicotest.WebSite.Models.User", b =>

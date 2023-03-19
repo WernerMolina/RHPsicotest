@@ -1,4 +1,4 @@
-﻿@model Test
+﻿@model IEnumerable<PPGIPG>
 
 @{
     ViewData["Title"] = "Prueba-PPG-IPG";
@@ -48,9 +48,9 @@
 }
 
 
-<h2>Prueba: @Model.NameTest</h2>
-<form asp-action="Test1" method="post">
-    @foreach (var question in Model.Questions)
+<h2>Prueba: PPG-IPG</h2>
+<form asp-action="Test_PPGIPG" method="post">
+    @foreach (PPGIPG question in Model)
     {
         <div class="card my-2">
             <h5 class="card-header">Pregunta @question.QuestionNumber</h5>
@@ -82,7 +82,7 @@
                         <div class="card">
                             <div class="card-body">
                                 <input class="" type="radio" id="" name="responses[@i][0]" value="A"
-                                   style="width:25px; height: 25px" />
+                                   style="width:25px; height: 25px"/>
                             </div>
                         </div>
                         <div class="card">
@@ -96,7 +96,7 @@
                         <div class="card">
                             <div class="card-body">
                                 <input class="" type="radio" id="" name="responses[@i][0]" value="B"
-                                   style="width:25px; height: 25px" checked />
+                                   style="width:25px; height: 25px" checked/>
                             </div>
                         </div>
                         <div class="card">
@@ -116,7 +116,7 @@
                         <div class="card">
                             <div class="card-body">
                                 <input class="" type="radio" id="" name="responses[@i][1]" value="C"
-                                   style="width:25px; height: 25px" checked />
+                                   style="width:25px; height: 25px" checked/>
                             </div>
                         </div>
                     </div>

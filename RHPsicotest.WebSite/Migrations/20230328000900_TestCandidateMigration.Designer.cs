@@ -3,15 +3,17 @@ using System;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Infrastructure;
 using Microsoft.EntityFrameworkCore.Metadata;
+using Microsoft.EntityFrameworkCore.Migrations;
 using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
 using RHPsicotest.WebSite.Data;
 
 namespace RHPsicotest.WebSite.Migrations
 {
     [DbContext(typeof(RHPsicotestDbContext))]
-    partial class RHPsicotestDbContextModelSnapshot : ModelSnapshot
+    [Migration("20230328000900_TestCandidateMigration")]
+    partial class TestCandidateMigration
     {
-        protected override void BuildModel(ModelBuilder modelBuilder)
+        protected override void BuildTargetModel(ModelBuilder modelBuilder)
         {
 #pragma warning disable 612, 618
             modelBuilder
@@ -57,7 +59,7 @@ namespace RHPsicotest.WebSite.Migrations
                             IdPosition = 1,
                             IdRole = 3,
                             Password = "TW15",
-                            RegistrationDate = "17/03/2023 01:29 PM"
+                            RegistrationDate = "27/03/2023 06:08 PM"
                         });
                 });
 
@@ -308,7 +310,7 @@ namespace RHPsicotest.WebSite.Migrations
                         new
                         {
                             IdPosition = 1,
-                            CreationDate = "17/03/2023 01:29 PM",
+                            CreationDate = "27/03/2023 06:08 PM",
                             Department = "Tecnología de la Información",
                             PositionHigher = "Encargado de IT",
                             PositionName = "Desarrollador IT"
@@ -316,7 +318,7 @@ namespace RHPsicotest.WebSite.Migrations
                         new
                         {
                             IdPosition = 2,
-                            CreationDate = "17/03/2023 01:29 PM",
+                            CreationDate = "27/03/2023 06:08 PM",
                             Department = "Ventas",
                             PositionHigher = "Gerente Comercial",
                             PositionName = "Asesor de Venta"
@@ -408,10 +410,13 @@ namespace RHPsicotest.WebSite.Migrations
                         .HasColumnType("int")
                         .UseIdentityColumn();
 
-                    b.Property<string>("Description")
+                    b.Property<string>("Link")
                         .HasColumnType("nvarchar(max)");
 
                     b.Property<string>("NameTest")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("Time")
                         .HasColumnType("nvarchar(max)");
 
                     b.HasKey("IdTest");
@@ -422,8 +427,49 @@ namespace RHPsicotest.WebSite.Migrations
                         new
                         {
                             IdTest = 1,
-                            NameTest = "PPG-IPG"
+                            Link = "Test_PPGIPG",
+                            NameTest = "PPG-IPG",
+                            Time = "45 min."
+                        },
+                        new
+                        {
+                            IdTest = 2,
+                            Link = "Test_OTIS",
+                            NameTest = "OTIS",
+                            Time = "45 min."
+                        },
+                        new
+                        {
+                            IdTest = 3,
+                            Link = "Test_Dominos",
+                            NameTest = "Dominos",
+                            Time = "45 min."
+                        },
+                        new
+                        {
+                            IdTest = 4,
+                            Link = "Test_BFQ",
+                            NameTest = "BFQ",
+                            Time = "45 min."
                         });
+                });
+
+            modelBuilder.Entity("RHPsicotest.WebSite.Models.Test_Candidate", b =>
+                {
+                    b.Property<int>("IdCandidate")
+                        .HasColumnType("int");
+
+                    b.Property<int>("IdTest")
+                        .HasColumnType("int");
+
+                    b.Property<bool>("Status")
+                        .HasColumnType("bit");
+
+                    b.HasKey("IdCandidate", "IdTest");
+
+                    b.HasIndex("IdTest");
+
+                    b.ToTable("Test_Candidate");
                 });
 
             modelBuilder.Entity("RHPsicotest.WebSite.Models.Test_Position", b =>
@@ -471,7 +517,7 @@ namespace RHPsicotest.WebSite.Migrations
                             Email = "Wm25@gmail.com",
                             Name = "Werner Molina",
                             Password = "827ccb0eea8a706c4c34a16891f84e7b",
-                            RegistrationDate = "17/03/2023 01:29 PM"
+                            RegistrationDate = "27/03/2023 06:08 PM"
                         });
                 });
 
@@ -562,6 +608,25 @@ namespace RHPsicotest.WebSite.Migrations
                     b.Navigation("User");
                 });
 
+            modelBuilder.Entity("RHPsicotest.WebSite.Models.Test_Candidate", b =>
+                {
+                    b.HasOne("RHPsicotest.WebSite.Models.Candidate", "Candidate")
+                        .WithMany("Tests")
+                        .HasForeignKey("IdCandidate")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.HasOne("RHPsicotest.WebSite.Models.Test", "Test")
+                        .WithMany("Candidates")
+                        .HasForeignKey("IdTest")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("Candidate");
+
+                    b.Navigation("Test");
+                });
+
             modelBuilder.Entity("RHPsicotest.WebSite.Models.Test_Position", b =>
                 {
                     b.HasOne("RHPsicotest.WebSite.Models.Position", "Position")
@@ -584,6 +649,8 @@ namespace RHPsicotest.WebSite.Migrations
             modelBuilder.Entity("RHPsicotest.WebSite.Models.Candidate", b =>
                 {
                     b.Navigation("Expedient");
+
+                    b.Navigation("Tests");
                 });
 
             modelBuilder.Entity("RHPsicotest.WebSite.Models.Expedient", b =>
@@ -619,6 +686,8 @@ namespace RHPsicotest.WebSite.Migrations
 
             modelBuilder.Entity("RHPsicotest.WebSite.Models.Test", b =>
                 {
+                    b.Navigation("Candidates");
+
                     b.Navigation("Positions");
                 });
 

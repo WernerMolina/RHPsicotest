@@ -2,7 +2,7 @@
 
 namespace RHPsicotest.WebSite.Tests.Questions
 {
-    public class PPGIPG
+    public class Questions_PPGIPG
     {
         public byte QuestionNumber { get; set; }
         public string OptionA { get; set; }
@@ -10,11 +10,11 @@ namespace RHPsicotest.WebSite.Tests.Questions
         public string OptionC { get; set; }
         public string OptionD { get; set; }
 
-        public static List<PPGIPG> Questions()
+        public static List<Questions_PPGIPG> Questions()
         {
-            return new List<PPGIPG>
+            return new List<Questions_PPGIPG>
             {
-                new PPGIPG
+                new Questions_PPGIPG
                 {
                     QuestionNumber = 1,
                     OptionA = "Tiene don de gentes en reuniones sociales.",
@@ -22,7 +22,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionC = "Le falta confianza en sí mismo.",
                     OptionD = "Tiene cierta tendencia a dejarse llevar por sus sentimientos."
                 },
-                new PPGIPG
+                new Questions_PPGIPG
                 {
                     QuestionNumber = 2,
                     OptionA = "No le interesa relacionarse con los demás.",
@@ -30,7 +30,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionC = "No es muy digno de confianza.",
                     OptionD = "En las discusiones de grupo lleva la iniciativa."
                 },
-                new PPGIPG
+                new Questions_PPGIPG
                 {
                     QuestionNumber = 3,
                     OptionA = "Se comporta de una forma un tanto impulsiva y nerviosa.",
@@ -38,7 +38,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionC = "No le gustan las relaciones sociales.",
                     OptionD = "Trabaja de un modo muy constante y tenaz.1"
                 },
-                new PPGIPG
+                new Questions_PPGIPG
                 {
                     QuestionNumber = 4,
                     OptionA = "Le resulta fácil hacer nuevas amistades.",
@@ -46,7 +46,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionC = "Se deja llevar fácilmente por los demás.",
                     OptionD = "Se sabe controlar aunque le salgan las cosas mal."
                 },
-                new PPGIPG
+                new Questions_PPGIPG
                 {
                     QuestionNumber = 5,
                     OptionA = "Es capaz de tomar decisiones importantes sin la ayuda de nadie.",
@@ -54,7 +54,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionC = "Tiende a sentirse incómodo y en tensión.",
                     OptionD = "Termina su trabajo a pesar de las dificultades."
                 },
-                new PPGIPG
+                new Questions_PPGIPG
                 {
                     QuestionNumber = 6,
                     OptionA = "No le interesa demasiado relacionarse con los demás.",
@@ -62,7 +62,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionC = "En todo momento se siente seguro de sí mismo y sereno.",
                     OptionD = "Asume la dirección en actividades de grupo."
                 },
-                new PPGIPG
+                new Questions_PPGIPG
                 {
                     QuestionNumber = 7,
                     OptionA = "Es una persona en quien se puede confiar.",
@@ -70,7 +70,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionC = "No se siente muy seguro de sus propias decisiones.",
                     OptionD = "Prefiere estar con gente."
                 },
-                new PPGIPG
+                new Questions_PPGIPG
                 {
                     QuestionNumber = 8,
                     OptionA = "Le resulta fácil influir en los demás.",
@@ -78,7 +78,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionC = "Tiene pocos pero buenos amigos.",
                     OptionD = "Es una persona más bien nerviosa."
                 },
-                new PPGIPG
+                new Questions_PPGIPG
                 {
                     QuestionNumber = 9,
                     OptionA = "No hace amigos muy fácilmente.",
@@ -86,7 +86,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionC = "No abandona las tareas monótonas hasta que las termina.",
                     OptionD = "Es una persona poco equilibrada."
                 },
-                new PPGIPG
+                new Questions_PPGIPG
                 {
                     QuestionNumber = 10,
                     OptionA = "Se siente seguro en sus relaciones con los demás.",
@@ -94,7 +94,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionC = "Sus hábitos de trabajo están bien desarrollados.",
                     OptionD = "Prefiere estar con un grupo reducido de amigos."
                 },
-                new PPGIPG
+                new Questions_PPGIPG
                 {
                     QuestionNumber = 11,
                     OptionA = "Se enfada con bastante facilidad.",
@@ -102,7 +102,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionC = "No le gusta hablar con las personas a quienes no conoce.",
                     OptionD = "Es muy minucioso en todo lo que hace."
                 },
-                new PPGIPG
+                new Questions_PPGIPG
                 {
                     QuestionNumber = 12,
                     OptionA = "No le gusta discutir con los demás.",
@@ -110,7 +110,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionC = "Es una persona tranquila y sosegada.",
                     OptionD = "Tiende a ser muy sociable."
                 },
-                new PPGIPG
+                new Questions_PPGIPG
                 {
                     QuestionNumber = 13,
                     OptionA = "Es un individuo despreocupado.",
@@ -118,7 +118,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionC = "No le interesan las personas del sexo opuesto.",
                     OptionD = "Sabe cómo tratar a la gente."
                 },
-                new PPGIPG
+                new Questions_PPGIPG
                 {
                     QuestionNumber = 14,
                     OptionA = "Le resulta fácil ser amable con los demás.",
@@ -126,7 +126,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionC = "Su carácter le hace preocuparse por todo.",
                     OptionD = "Sigue haciendo un trabajo a pesar de las dificultades."
                 },
-                new PPGIPG
+                new Questions_PPGIPG
                 {
                     QuestionNumber = 15,
                     OptionA = "Es capaz de conseguir que los demás cambien de opinión.",
@@ -134,7 +134,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionC = "Es un individuo bastante nervioso.",
                     OptionD = "Es muy constante en cualquier tarea que ha emprendido."
                 },
-                new PPGIPG
+                new Questions_PPGIPG
                 {
                     QuestionNumber = 16,
                     OptionA = "Es tranquilo y fácil de tratar.",
@@ -142,7 +142,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionC = "Le gusta estar rodeado de mucha gente.",
                     OptionD = "No se siente muy seguro de sus aptitudes."
                 },
-                new PPGIPG
+                new Questions_PPGIPG
                 {
                     QuestionNumber = 17,
                     OptionA = "Se puede confiar plenamente en él.",
@@ -150,7 +150,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionC = "Le resulta difícil estar tranquilo.",
                     OptionD = "Toma parte activa en las discusiones del grupo."
                 },
-                new PPGIPG
+                new Questions_PPGIPG
                 {
                     QuestionNumber = 18,
                     OptionA = "Cuando tiene un problema no se da fácilmente por vencido.",
@@ -158,7 +158,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionC = "Le falta confianza en sí mismo.",
                     OptionD = "Prefiere pasar el tiempo en compañía de otros."
                 },
-                new PPGIPG
+                new Questions_PPGIPG
                 {
                     QuestionNumber = 19,
                     OptionA = "Tiene ideas muy originales.",
@@ -166,7 +166,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionC = "Tiende a criticar a los demás.",
                     OptionD = "Toma decisiones después de haberlas meditado mucho."
                 },
-                new PPGIPG
+                new Questions_PPGIPG
                 {
                     QuestionNumber = 20,
                     OptionA = "Cree que todo el mundo es esencialmente sincero.",
@@ -174,7 +174,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionC = "Tiende a averiguar el porqué de las cosas.",
                     OptionD = "Tiende a actuar impulsivamente."
                 },
-                new PPGIPG
+                new Questions_PPGIPG
                 {
                     QuestionNumber = 21,
                     OptionA = "Es una persona muy activa.",
@@ -182,7 +182,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionC = "No le gusta trabajar en tareas complicadas y difíciles.",
                     OptionD = "Prefiere fiestas movidas a reuniones tranquilas."
                 },
-                new PPGIPG
+                new Questions_PPGIPG
                 {
                     QuestionNumber = 22,
                     OptionA = "Le gustan las discusiones de carácter filosófico.",
@@ -190,7 +190,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionC = "Piensa mucho antes de obrar.",
                     OptionD = "No tiene mucha confianza en los demás."
                 },
-                new PPGIPG
+                new Questions_PPGIPG
                 {
                     QuestionNumber = 23,
                     OptionA = "Le gusta ante todo trabajar con ideas.",
@@ -198,7 +198,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionC = "Es muy prudente al tomar una decisión.",
                     OptionD = "Le resulta difícil llevarse bien con bastante gente."
                 },
-                new PPGIPG
+                new Questions_PPGIPG
                 {
                     QuestionNumber = 24,
                     OptionA = "Es una persona a la que le gusta “probar fortuna”.",
@@ -206,7 +206,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionC = "Consigue hacer muchas cosas en poco tiempo.",
                     OptionD = "Pasa bastante tiempo elaborando nuevas ideas."
                 },
-                new PPGIPG
+                new Questions_PPGIPG
                 {
                     QuestionNumber = 25,
                     OptionA = "Es un individuo con mucha paciencia.",
@@ -214,7 +214,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionC = "Es capaz de estar trabajando mucho tiempo seguido.",
                     OptionD = "Le gusta llevar a cabo un proyecto que planearlo."
                 },
-                new PPGIPG
+                new Questions_PPGIPG
                 {
                     QuestionNumber = 26,
                     OptionA = "Se encuentra muy cansado y fatigado al terminar el día.",
@@ -222,7 +222,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionC = "No es rencoroso con los demás.",
                     OptionD = "Tiene un gran afán de saber."
                 },
-                new PPGIPG
+                new Questions_PPGIPG
                 {
                     QuestionNumber = 27,
                     OptionA = "No actúa al primer impulso.",
@@ -230,7 +230,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionC = "No tiene interés para juzgar con un sentido crítico.",
                     OptionD = "Prefiere trabajar con rapidez."
                 },
-                new PPGIPG
+                new Questions_PPGIPG
                 {
                     QuestionNumber = 28,
                     OptionA = "Tiende a sentirse molesto con la gente.",
@@ -238,7 +238,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionC = "Preferiría no aventurarse a correr riesgos.",
                     OptionD = "Prefiere un trabajo que exija poco o nada pensar con originalidad."
                 },
-                new PPGIPG
+                new Questions_PPGIPG
                 {
                     QuestionNumber = 29,
                     OptionA = "Es una persona muy precavida.",
@@ -246,7 +246,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionC = "Tiene mucho tacto y diplomacia.",
                     OptionD = "Prefiere no emplear la inteligencia en pensamientos profundos."
                 },
-                new PPGIPG
+                new Questions_PPGIPG
                 {
                     QuestionNumber = 30,
                     OptionA = "Pierde fácilmente la paciencia con la gente.",
@@ -254,7 +254,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionC = "Tiende a ser original y creador.",
                     OptionD = "No le gustan demasiado las emociones y sensaciones nuevas."
                 },
-                new PPGIPG
+                new Questions_PPGIPG
                 {
                     QuestionNumber = 31,
                     OptionA = "Tiende a actuar por corazonadas.",
@@ -262,7 +262,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionC = "No confía en los demás hasta tener garantías.",
                     OptionD = "Le gustan los temas que exigen mucha reflexión."
                 },
-                new PPGIPG
+                new Questions_PPGIPG
                 {
                     QuestionNumber = 32,
                     OptionA = "No le gusta trabajar a un ritmo rápido.",
@@ -270,7 +270,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionC = "Tiende a ceder a los deseos del momento.",
                     OptionD = "Disfruta resolviendo problemas complicados."
                 },
-                new PPGIPG
+                new Questions_PPGIPG
                 {
                     QuestionNumber = 33,
                     OptionA = "Es un trabajador muy activo.",
@@ -278,7 +278,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionC = "No le interesan los problemas que exigen razonar mucho.",
                     OptionD = "Tiende a actuar primero y a pensar después."
                 },
-                new PPGIPG
+                new Questions_PPGIPG
                 {
                     QuestionNumber = 34,
                     OptionA = "Siempre habla bien de los otros.",
@@ -286,7 +286,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionC = "No le interesa discutir de cosas que obliguen a pensar.",
                     OptionD = "No se da prisa de ir de un lado a otro."
                 },
-                new PPGIPG
+                new Questions_PPGIPG
                 {
                     QuestionNumber = 35,
                     OptionA = "No tiene una mente inquisitiva.",
@@ -294,7 +294,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionC = "Generalmente esta rebosante de energía.",
                     OptionD = "Se irrita por las debilidades de los demás."
                 },
-                new PPGIPG
+                new Questions_PPGIPG
                 {
                     QuestionNumber = 36,
                     OptionA = "Es capaz de realizar más cosas que los demás.",
@@ -302,7 +302,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionC = "Le molesta que le critiquen.",
                     OptionD = "Le gusta trabajar con ideas que con objetos."
                 },
-                new PPGIPG
+                new Questions_PPGIPG
                 {
                     QuestionNumber = 37,
                     OptionA = "Confía mucho en los demás.",
@@ -310,7 +310,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionC = "Hace las cosas “de golpe”.",
                     OptionD = "Rebosa vitalidad y energía."
                 },
-                new PPGIPG
+                new Questions_PPGIPG
                 {
                     QuestionNumber = 38,
                     OptionA = "Toma decisiones con demasiada rapidez.",

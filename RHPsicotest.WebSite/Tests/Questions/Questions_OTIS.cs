@@ -2,7 +2,7 @@
 
 namespace RHPsicotest.WebSite.Tests.Questions
 {
-    public class OTIS
+    public class Questions_OTIS
     {
         public byte QuestionNumber { get; set; }
         public string Question { get; set; }
@@ -12,11 +12,11 @@ namespace RHPsicotest.WebSite.Tests.Questions
         public string OptionD { get; set; }
         public string OptionE { get; set; }
 
-        public static List<OTIS> Questions()
+        public static List<Questions_OTIS> Questions()
         {
-            return new List<OTIS>
+            return new List<Questions_OTIS>
             {
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 1,
                     Question = "¿Qué expresa mejor lo que es un martillo?",
@@ -26,7 +26,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "Herramienta",
                     OptionE = "Máquina"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 2,
                     Question = "¿Cuál de esas cinco palabras significa lo contrario de GANAR?",
@@ -36,7 +36,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "Acceder",
                     OptionE = "Ensayar"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 3,
                     Question = "La hierba es para la vaca lo que el pan es para...",
@@ -46,7 +46,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "El hombre",
                     OptionE = "La cosecha"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 4,
                     Question = "¿Qué es para el automóvil lo que el carbón es para la locomotora?",
@@ -56,7 +56,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "La gasolina",
                     OptionE = "La bocina"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 5,
                     Question = "Los números que vienen aquí debajo forman una serie y uno de ellos no es correcto. ¿Qué número debería ir en su lugar? 5  10  15  20  25  30  35  39",
@@ -66,7 +66,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "45",
                     OptionE = "48"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 6,
                     Question = "La mano es para el brazo lo que el pie es para...",
@@ -76,7 +76,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "El puño",
                     OptionE = "La rodilla"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 7,
                     Question = "De un muchacho que no hace más que hablar de sus cualidades y de su sabiduría, se dice que...",
@@ -86,7 +86,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "Se divierte",
                     OptionE = "Se alaba"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 8,
                     Question = "De una persona que tiene deseos de hacer una cosa pero teme el fracaso, se dice que es...",
@@ -96,7 +96,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "Enérgica",
                     OptionE = "Tímida"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 9,
                     Question = "El sombreo es para la cabeza lo que el dedal es para...",
@@ -106,7 +106,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "La mano",
                     OptionE = "La costura"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 10,
                     Question = "El hijo de la hermana de mi padre es mi...",
@@ -116,7 +116,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "Tío",
                     OptionE = "Nieto"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 11,
                     Question = "¿Cuál de estas cantidades es la mayor?",
@@ -126,7 +126,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "5,064",
                     OptionE = "4,108"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 12,
                     Question = "Cuando sabemos que un acontecimiento va a pasar sin ninguna clase de dudas, decimos que es...",
@@ -136,7 +136,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "Posible",
                     OptionE = "Diferido"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 13,
                     Question = "¿Qué palabra indica el lado opuesto de ESTE?",
@@ -146,7 +146,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "Sur",
                     OptionE = "Oeste"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 14,
                     Question = "¿Qué palabra indica lo contrario de soberbia?",
@@ -156,7 +156,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "Variedad",
                     OptionE = "Altanía"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 15,
                     Question = "¿Cuál de estas cinco cosas no debería agruparse a las demás?",
@@ -166,7 +166,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "Pelota",
                     OptionE = "Higo"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 16,
                     Question = "¿Qué definición de estas expresa más exactamente lo que es un reloj?",
@@ -176,7 +176,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "Un instrumento que mide le tiempo",
                     OptionE = "Una cosa redonda que tiene aguja y cristal"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 17,
                     Question = "Si una persona al salir de su casa, da siete pasos hacia la derecha y después retrocede cuatro hacia la izquierda, ¿A cuántos pasos está de su casa?",
@@ -186,7 +186,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "3",
                     OptionE = "10"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 18,
                     Question = "Si comparamos el automóvil a una carreta, ¿A qué deberíamos comparar una motocicleta?",
@@ -196,7 +196,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "Al tren",
                     OptionE = "A la bicicleta"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 19,
                     Question = "¿Cuál es la razón por la cual las fachadas de los comercios están muy iluminadas?",
@@ -206,7 +206,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "Para aumenta la iluminación de la calle",
                     OptionE = "Porque el Ayuntamiento les obliga"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 20,
                     Question = "¿Cuál de estas cinco cosas tienen más parecido con manzana, melocotón y pera?",
@@ -216,7 +216,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "Jugo",
                     OptionE = "Cascara"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 21,
                     Question = "En el abecedario ¿Qué letra sigue a la K?",
@@ -226,7 +226,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "La L",
                     OptionE = "La N"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 22,
                     Question = "El rey es a la monarquía lo que el presidente es a...",
@@ -236,7 +236,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "Un monárquico",
                     OptionE = "Un repubricano"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 23,
                     Question = "La lana es para el carnero lo que las plumas son para...",
@@ -246,7 +246,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "La cabra",
                     OptionE = "La cama"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 24,
                     Question = "¿Cuál de estas definiciones expresa más exactamente lo que es un cordero?",
@@ -256,7 +256,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "Un carnero joven",
                     OptionE = "Un animalito que come hierba"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 25,
                     Question = "Pesado es a plomo lo que sonoro es a...",
@@ -266,7 +266,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "Gris",
                     OptionE = "Ruido"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 26,
                     Question = "Mejor es a bueno lo que peor es a...",
@@ -276,7 +276,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "Nulo",
                     OptionE = "Superior"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 27,
                     Question = "¿Cuál de estas cosas tiene más parecido con las tenazas, alambre y clavo?",
@@ -286,7 +286,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "Lápiz",
                     OptionE = "Llave"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 28,
                     Question = "Ante el dolor de los demás normalmente sentimos...",
@@ -296,7 +296,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "Indiferencia",
                     OptionE = "Nostalgia"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 29,
                     Question = "Cuando alguien concibe una nueva máquina, se dice que ha hecho una...",
@@ -306,7 +306,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "Novedad",
                     OptionE = "Invención"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 30,
                     Question = "¿Qué es para la abeja lo que las uñas son para el gato?",
@@ -316,7 +316,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "Cera",
                     OptionE = "Aguijón"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 31,
                     Question = "Uno de los números de esta serie está equivocado ¿Qué número debería ir en su lugar? 1  7  2  7  3  7  4  7  5  7  6  7  8  7",
@@ -326,7 +326,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "8",
                     OptionE = "9"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 32,
                     Question = "¿Cuál es la primera razón por la que vemos cada día sustituir los caballos por los automóviles?",
@@ -336,7 +336,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "Los autos son más económicos que los caballos",
                     OptionE = "Las reparaciones de los autos sonmás baratas que la de los caballos"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 33,
                     Question = "La corteza es para la naranja y la vaina es para el guisante lo que la cascara es para...",
@@ -346,7 +346,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "El melocotón",
                     OptionE = "La gallina"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 34,
                     Question = "¿Qué es para el criminal lo que el hospital es para el enfermo?",
@@ -356,7 +356,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "Cárcel",
                     OptionE = "Sentencia"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 35,
                     Question = "Si estos números estuviesen ordenados, ¿Por qué letra empezaría el del centro?",
@@ -366,7 +366,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "la D",
                     OptionE = "La C"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 36,
                     Question = "A 30 centavos la cartulina, ¿Cuántas podrán comprarse por 3 dólares?",
@@ -376,7 +376,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "3 cartulinas",
                     OptionE = "25 cartulinas"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 37,
                     Question = "De una cantidad que disminuye se dice que...",
@@ -386,7 +386,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "Muere",
                     OptionE = "Desaparece"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 38,
                     Question = "Hay un refrán que dice no es oro todo lo que reluce y esto significa",
@@ -396,7 +396,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "No hay que llevar bisutería que imite al oro",
                     OptionE = "Hay gente a quienes les gusta exhibir sus riquezas"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 39,
                     Question = "En una lengua extranjera KOLO quiere decir niño y DAAK KOLO niño bueno. ¿Por cuál letra empieza la palabra que significa bueno en ese idioma?",
@@ -406,7 +406,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "La S",
                     OptionE = "La A"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 40,
                     Question = "Este refrán, “más vale pájaro en mano que cien volando”, quiere decir",
@@ -416,7 +416,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "El que está en todas partes no está en ninguna",
                     OptionE = "Cuando se tiene una cosa hay que procurar conservar"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 41,
                     Question = "¿Cuál de estas cinco cosas es más compleja?",
@@ -426,7 +426,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "Rama",
                     OptionE = "Tronco"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 42,
                     Question = "Si estas palabras estuviesen convenientemente ordenadas para formar una frase ¿Por cuál letra empezaría la tercera palabra? CON  DIME  ERES  QUIEN  DIRE  ANDAS  Y  TE  QUIEN",
@@ -436,7 +436,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "La C",
                     OptionE = "La Y"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 43,
                     Question = "Si Jorge es mayor que Pedro, y Pedro es mayor que Juan, entonces Jorge es ________ que Juan.",
@@ -446,7 +446,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "No se puede saber",
                     OptionE = ""
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 44,
                     Question = "¿Cuál de estas palabras es la primera que aparece en un diccionario?",
@@ -456,7 +456,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "Noche",
                     OptionE = "Pintura"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 45,
                     Question = "Si las palabras General, Teniente, Soldado, Coronel y Alférez estuviesen colocadas indicando el orden jerárquico que significan, ¿Por qué letra empezaría la del centro?",
@@ -466,7 +466,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "La C",
                     OptionE = "La A"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 46,
                     Question = "Hay un refrán que dice un grano no hace granero, pero ayuda al compañero, y esto significa",
@@ -476,7 +476,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "En casa pobre no es necesario granero",
                     OptionE = "Las personas deben ayudarse unas a otras"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 47,
                     Question = "Si Juan es mayor que José, y José tiene la misma edad que Carlos, entonces",
@@ -486,7 +486,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "Juan es menor que Carlos",
                     OptionE = "José es el menor de los tres"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 48,
                     Question = "Ordenando la frase que viene aquí debajo, ¿Por cuál letra empezaría la última palabra? A  FALTA  TORTAS  BUENAS  PAN  SON  DE",
@@ -496,7 +496,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "La B",
                     OptionE = "La S"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 49,
                     Question = "Si en una caja grande hubiera dos más pequeñas y dentro de cada una de estas dos hubiera cinco, ¿Cuántas habría en total?",
@@ -506,7 +506,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "15",
                     OptionE = "8"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 50,
                     Question = "¿Qué indica mejor lo que es una mentira?",
@@ -516,7 +516,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "Una exageración",
                     OptionE = "Una respuesta inexacta"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 51,
                     Question = "En un idioma extranjero SOTO GRON quiere decir muy caliente y PASS GRON muy frio ¿Por cuál letra empieza la palabra que significa “muy” en ese idioma?",
@@ -526,7 +526,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "La G",
                     OptionE = "La P"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 52,
                     Question = "La palabra que mejor expresa que una cosa o institución se mantiene a lo largo del tiempo es...",
@@ -536,7 +536,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "Sólida",
                     OptionE = "Verdadera"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 53,
                     Question = "Si Pablo es mayor que Luis y si Pablo es más joven que Andrés, entonces",
@@ -546,7 +546,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "El mayor de todos es Luis",
                     OptionE = "Pablo es mayor que Andrés"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 54,
                     Question = "¿Cuál de estas cosas tiene más parecido con serpiente, vaca y gorrión?",
@@ -556,7 +556,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "Pluma",
                     OptionE = "Piel"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 55,
                     Question = "Hay un refrán que dice a hierro caliente, batir de repente y esto significa",
@@ -566,7 +566,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "Los herreros han de trabajar siempre de prisa",
                     OptionE = "El trabajo del hierro es cansado"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 56,
                     Question = "Si las palabras que vienen aquí debajo estuviesen ordenadas ¿Por cuál letra empezaría la del centro? SEMANA  AÑO  HORA  SEGUNDO  DIA  MES   MINUTO",
@@ -576,7 +576,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "La D",
                     OptionE = "La A"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 57,
                     Question = "El capitán es para el barco lo que el alcalde es para...",
@@ -586,7 +586,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "El patrón",
                     OptionE = "El juez"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 58,
                     Question = "Uno de los números de la serie que viene aquí debajo está equivocado ¿Qué numero debería ir en su lugar? 2  3  4  3  2  3  4  3  2  4",
@@ -596,7 +596,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "6",
                     OptionE = "5"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 59,
                     Question = "Si un pleito se resuelve por mutuas concesiones, se dice que ha habido...",
@@ -606,7 +606,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "Proceso",
                     OptionE = "Convenio"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 60,
                     Question = "La oración que viene aquí debajo tiene las palabras desordenadas. ¿Qué letra debe marcarse atendiendo a la frase ordenada? FRASE  LA  LETRA  SEÑALE  PRIMERA  ESTA  DE",
@@ -616,7 +616,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "La S",
                     OptionE = "La D"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 61,
                     Question = "En la serie de números que aparece aquí abajo, cuente todos los 5 que están delante de un 7. ¿Cuántos son?",
@@ -626,7 +626,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "5",
                     OptionE = "6"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 62,
                     Question = "¿Qué indica mejor lo que es un termómetro?",
@@ -636,7 +636,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "Un instrumento para medir la temperatura",
                     OptionE = "Un objeto que utilizan los médicos"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 63,
                     Question = "¿Cuál de estas palabras es la primera que aparece en un diccionario?",
@@ -646,7 +646,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "Bujía",
                     OptionE = "Bretón"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 64,
                     Question = "Uno de los números de la serie que aparece aquí debajo está equivocado ¿Qué numero debería ir en su lugar? 1  2  4  8  12  32  64",
@@ -656,7 +656,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "24",
                     OptionE = "6"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 65,
                     Question = "¿Cuál de estas palabras significa lo contrario de COMUN?",
@@ -666,7 +666,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "Raro",
                     OptionE = "Interesante"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 66,
                     Question = "¿Cuál de estas cinco cosas tienen más parecido con Presidente, Almirante y General?",
@@ -676,7 +676,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "República",
                     OptionE = "Soldado"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 67,
                     Question = "Si las palabras que aparecen aquí debajo estuvieran ordenadas, ¿Por cuál letra empezaría la del centro? Adolescente  Niño  Hombre  Viejo  Bebe",
@@ -686,7 +686,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "La B",
                     OptionE = "La N"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 68,
                     Question = "¿Cuál de estas definiciones indican más exactamente lo que es un caballo?",
@@ -696,7 +696,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "Un animal que tira de los carros",
                     OptionE = "Un rumiante"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 69,
                     Question = "Un idioma extranjero BECO PRAC quiere decir un poco de pan, KLUP PRAC un poco de leche y BECO OTOH KLUP PRAC un poco de pan y leche. ¿Por cuál letra empieza la palabra que significa y en dicho idioma?",
@@ -706,7 +706,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "La O",
                     OptionE = "La Y"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 70,
                     Question = "Si las palabras que aparecen aquí debajo estuviesen convenientemente ordenadas para formar una frase, ¿Por cuál letra empezaría la tercera palabra? MADRUGA  QUIEN  LE  DIOS  A  AYUDA",
@@ -716,7 +716,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "La D",
                     OptionE = "La L"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 71,
                     Question = "¿Cuál de estas palabras es la ultima que aparece en un diccionario?",
@@ -726,7 +726,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "Norte",
                     OptionE = "Labio"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 72,
                     Question = "Si se ordena la frase que aparece aquí debajo, ¿Qué letra cumple lo que se dice en ella? EN  LETRA  RECUADRO  A  ESCRIBA  LA  EL",
@@ -736,7 +736,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "La R",
                     OptionE = "La B"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 73,
                     Question = "Uno de los números de la serie que aparece aquí debajo está equivocado, ¿Qué numero debería ir en su lugar? 1  2  5  6  9  10  13  14  16  18",
@@ -746,7 +746,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "15",
                     OptionE = "16"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 74,
                     Question = "Si un ciclista recorre 250 metros en 25 segundos,  ¿Cuántos metros recorrerá en 12 segundos?",
@@ -756,7 +756,7 @@ namespace RHPsicotest.WebSite.Tests.Questions
                     OptionD = "4",
                     OptionE = "25"
                 },
-                new OTIS
+                new Questions_OTIS
                 {
                     QuestionNumber = 75,
                     Question = "Si la frase que aparece aquí debajo estuviera ordenada, ¿Qué numero cumple lo que en ella se dice? Y  SUMA  CUATRO  ESCRIBA  TRES  LA  UNO  DE",

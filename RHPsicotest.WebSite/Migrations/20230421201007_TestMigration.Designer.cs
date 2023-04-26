@@ -10,8 +10,8 @@ using RHPsicotest.WebSite.Data;
 namespace RHPsicotest.WebSite.Migrations
 {
     [DbContext(typeof(RHPsicotestDbContext))]
-    [Migration("20230328000900_TestCandidateMigration")]
-    partial class TestCandidateMigration
+    [Migration("20230421201007_TestMigration")]
+    partial class TestMigration
     {
         protected override void BuildTargetModel(ModelBuilder modelBuilder)
         {
@@ -59,7 +59,7 @@ namespace RHPsicotest.WebSite.Migrations
                             IdPosition = 1,
                             IdRole = 3,
                             Password = "TW15",
-                            RegistrationDate = "27/03/2023 06:08 PM"
+                            RegistrationDate = "21/04/2023 02:10 PM"
                         });
                 });
 
@@ -310,7 +310,7 @@ namespace RHPsicotest.WebSite.Migrations
                         new
                         {
                             IdPosition = 1,
-                            CreationDate = "27/03/2023 06:08 PM",
+                            CreationDate = "21/04/2023 02:10 PM",
                             Department = "Tecnología de la Información",
                             PositionHigher = "Encargado de IT",
                             PositionName = "Desarrollador IT"
@@ -318,7 +318,7 @@ namespace RHPsicotest.WebSite.Migrations
                         new
                         {
                             IdPosition = 2,
-                            CreationDate = "27/03/2023 06:08 PM",
+                            CreationDate = "21/04/2023 02:10 PM",
                             Department = "Ventas",
                             PositionHigher = "Gerente Comercial",
                             PositionName = "Asesor de Venta"
@@ -386,12 +386,12 @@ namespace RHPsicotest.WebSite.Migrations
                     b.Property<int>("IdRole")
                         .HasColumnType("int");
 
-                    b.Property<int>("IdCandidate")
+                    b.Property<int>("IdUser")
                         .HasColumnType("int");
 
-                    b.HasKey("IdRole", "IdCandidate");
+                    b.HasKey("IdRole", "IdUser");
 
-                    b.HasIndex("IdCandidate");
+                    b.HasIndex("IdUser");
 
                     b.ToTable("Role_User");
 
@@ -489,7 +489,7 @@ namespace RHPsicotest.WebSite.Migrations
 
             modelBuilder.Entity("RHPsicotest.WebSite.Models.User", b =>
                 {
-                    b.Property<int>("IdCandidate")
+                    b.Property<int>("IdUser")
                         .ValueGeneratedOnAdd()
                         .HasColumnType("int")
                         .UseIdentityColumn();
@@ -506,7 +506,7 @@ namespace RHPsicotest.WebSite.Migrations
                     b.Property<string>("RegistrationDate")
                         .HasColumnType("nvarchar(max)");
 
-                    b.HasKey("IdCandidate");
+                    b.HasKey("IdUser");
 
                     b.ToTable("User");
 
@@ -517,7 +517,7 @@ namespace RHPsicotest.WebSite.Migrations
                             Email = "Wm25@gmail.com",
                             Name = "Werner Molina",
                             Password = "827ccb0eea8a706c4c34a16891f84e7b",
-                            RegistrationDate = "27/03/2023 06:08 PM"
+                            RegistrationDate = "21/04/2023 02:10 PM"
                         });
                 });
 
@@ -599,7 +599,7 @@ namespace RHPsicotest.WebSite.Migrations
 
                     b.HasOne("RHPsicotest.WebSite.Models.User", "User")
                         .WithMany("Roles")
-                        .HasForeignKey("IdCandidate")
+                        .HasForeignKey("IdUser")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 

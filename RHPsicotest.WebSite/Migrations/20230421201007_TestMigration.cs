@@ -3,7 +3,7 @@ using Microsoft.EntityFrameworkCore.Migrations;
 
 namespace RHPsicotest.WebSite.Migrations
 {
-    public partial class NewMigration : Migration
+    public partial class TestMigration : Migration
     {
         protected override void Up(MigrationBuilder migrationBuilder)
         {
@@ -70,7 +70,8 @@ namespace RHPsicotest.WebSite.Migrations
                     IdTest = table.Column<int>(type: "int", nullable: false)
                         .Annotation("SqlServer:Identity", "1, 1"),
                     NameTest = table.Column<string>(type: "nvarchar(max)", nullable: true),
-                    Description = table.Column<string>(type: "nvarchar(max)", nullable: true)
+                    Time = table.Column<string>(type: "nvarchar(max)", nullable: true),
+                    Link = table.Column<string>(type: "nvarchar(max)", nullable: true)
                 },
                 constraints: table =>
                 {
@@ -190,7 +191,7 @@ namespace RHPsicotest.WebSite.Migrations
                         name: "FK_Role_User_User_IdUser",
                         column: x => x.IdUser,
                         principalTable: "User",
-                        principalColumn: "IdCandidate",
+                        principalColumn: "IdUser",
                         onDelete: ReferentialAction.Cascade);
                 });
 
@@ -228,6 +229,31 @@ namespace RHPsicotest.WebSite.Migrations
                         column: x => x.IdCandidate,
                         principalTable: "Candidate",
                         principalColumn: "IdCandidate",
+                        onDelete: ReferentialAction.Cascade);
+                });
+
+            migrationBuilder.CreateTable(
+                name: "Test_Candidate",
+                columns: table => new
+                {
+                    IdTest = table.Column<int>(type: "int", nullable: false),
+                    IdCandidate = table.Column<int>(type: "int", nullable: false),
+                    Status = table.Column<bool>(type: "bit", nullable: false)
+                },
+                constraints: table =>
+                {
+                    table.PrimaryKey("PK_Test_Candidate", x => new { x.IdCandidate, x.IdTest });
+                    table.ForeignKey(
+                        name: "FK_Test_Candidate_Candidate_IdCandidate",
+                        column: x => x.IdCandidate,
+                        principalTable: "Candidate",
+                        principalColumn: "IdCandidate",
+                        onDelete: ReferentialAction.Cascade);
+                    table.ForeignKey(
+                        name: "FK_Test_Candidate_Test_IdTest",
+                        column: x => x.IdTest,
+                        principalTable: "Test",
+                        principalColumn: "IdTest",
                         onDelete: ReferentialAction.Cascade);
                 });
 
@@ -290,8 +316,8 @@ namespace RHPsicotest.WebSite.Migrations
                 columns: new[] { "IdPosition", "CreationDate", "Department", "PositionHigher", "PositionName" },
                 values: new object[,]
                 {
-                    { 1, "17/03/2023 01:29 PM", "Tecnología de la Información", "Encargado de IT", "Desarrollador IT" },
-                    { 2, "17/03/2023 01:29 PM", "Ventas", "Gerente Comercial", "Asesor de Venta" }
+                    { 1, "21/04/2023 02:10 PM", "Tecnología de la Información", "Encargado de IT", "Desarrollador IT" },
+                    { 2, "21/04/2023 02:10 PM", "Ventas", "Gerente Comercial", "Asesor de Venta" }
                 });
 
             migrationBuilder.InsertData(
@@ -306,18 +332,24 @@ namespace RHPsicotest.WebSite.Migrations
 
             migrationBuilder.InsertData(
                 table: "Test",
-                columns: new[] { "IdTest", "Description", "NameTest" },
-                values: new object[] { 1, null, "PPG-IPG" });
+                columns: new[] { "IdTest", "Link", "NameTest", "Time" },
+                values: new object[,]
+                {
+                    { 4, "Test_BFQ", "BFQ", "45 min." },
+                    { 1, "Test_PPGIPG", "PPG-IPG", "45 min." },
+                    { 2, "Test_OTIS", "OTIS", "45 min." },
+                    { 3, "Test_Dominos", "Dominos", "45 min." }
+                });
 
             migrationBuilder.InsertData(
                 table: "User",
-                columns: new[] { "IdCandidate", "Email", "Name", "Password", "RegistrationDate" },
-                values: new object[] { 1, "Wm25@gmail.com", "Werner Molina", "827ccb0eea8a706c4c34a16891f84e7b", "17/03/2023 01:29 PM" });
+                columns: new[] { "IdUser", "Email", "Name", "Password", "RegistrationDate" },
+                values: new object[] { 1, "Wm25@gmail.com", "Werner Molina", "827ccb0eea8a706c4c34a16891f84e7b", "21/04/2023 02:10 PM" });
 
             migrationBuilder.InsertData(
                 table: "Candidate",
                 columns: new[] { "IdCandidate", "Email", "IdPosition", "IdRole", "Password", "RegistrationDate" },
-                values: new object[] { 1, "ml22002@esfe.agape.edu.sv", 1, 3, "TW15", "17/03/2023 01:29 PM" });
+                values: new object[] { 1, "ml22002@esfe.agape.edu.sv", 1, 3, "TW15", "21/04/2023 02:10 PM" });
 
             migrationBuilder.InsertData(
                 table: "Permission_Role",
@@ -332,7 +364,7 @@ namespace RHPsicotest.WebSite.Migrations
 
             migrationBuilder.InsertData(
                 table: "Role_User",
-                columns: new[] { "IdRole", "IdCandidate" },
+                columns: new[] { "IdRole", "IdUser" },
                 values: new object[] { 1, 1 });
 
             migrationBuilder.CreateIndex(
@@ -364,7 +396,12 @@ namespace RHPsicotest.WebSite.Migrations
             migrationBuilder.CreateIndex(
                 name: "IX_Role_User_IdUser",
                 table: "Role_User",
-                column: "IdCandidate");
+                column: "IdUser");
+
+            migrationBuilder.CreateIndex(
+                name: "IX_Test_Candidate_IdTest",
+                table: "Test_Candidate",
+                column: "IdTest");
 
             migrationBuilder.CreateIndex(
                 name: "IX_Test_Position_IdPosition",
@@ -382,6 +419,9 @@ namespace RHPsicotest.WebSite.Migrations
 
             migrationBuilder.DropTable(
                 name: "Role_User");
+
+            migrationBuilder.DropTable(
+                name: "Test_Candidate");
 
             migrationBuilder.DropTable(
                 name: "Test_Position");

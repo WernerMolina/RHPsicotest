@@ -57,7 +57,7 @@ namespace RHPsicotest.WebSite.Migrations
                             IdPosition = 1,
                             IdRole = 3,
                             Password = "TW15",
-                            RegistrationDate = "09/06/2023 12:09 AM"
+                            RegistrationDate = "09/06/2023 02:34 PM"
                         });
                 });
 
@@ -306,6 +306,30 @@ namespace RHPsicotest.WebSite.Migrations
                             IdFactor = 26,
                             DescriptionFactor = "",
                             FactorName = "Q4"
+                        },
+                        new
+                        {
+                            IdFactor = 27,
+                            DescriptionFactor = "",
+                            FactorName = "QI"
+                        },
+                        new
+                        {
+                            IdFactor = 28,
+                            DescriptionFactor = "",
+                            FactorName = "QII"
+                        },
+                        new
+                        {
+                            IdFactor = 29,
+                            DescriptionFactor = "",
+                            FactorName = "QIII"
+                        },
+                        new
+                        {
+                            IdFactor = 30,
+                            DescriptionFactor = "",
+                            FactorName = "QIV"
                         });
                 });
 
@@ -410,7 +434,7 @@ namespace RHPsicotest.WebSite.Migrations
                         new
                         {
                             IdPosition = 1,
-                            CreationDate = "09/06/2023 12:09 AM",
+                            CreationDate = "09/06/2023 02:34 PM",
                             Department = "Tecnología de la Información",
                             PositionHigher = "Encargado de IT",
                             PositionName = "Desarrollador IT"
@@ -418,7 +442,7 @@ namespace RHPsicotest.WebSite.Migrations
                         new
                         {
                             IdPosition = 2,
-                            CreationDate = "09/06/2023 12:09 AM",
+                            CreationDate = "09/06/2023 02:34 PM",
                             Department = "Ventas",
                             PositionHigher = "Gerente Comercial",
                             PositionName = "Asesor de Venta"
@@ -636,7 +660,7 @@ namespace RHPsicotest.WebSite.Migrations
                             Email = "Wm25@gmail.com",
                             Name = "Werner Molina",
                             Password = "827ccb0eea8a706c4c34a16891f84e7b",
-                            RegistrationDate = "09/06/2023 12:09 AM"
+                            RegistrationDate = "09/06/2023 02:34 PM"
                         });
                 });
 

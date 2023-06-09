@@ -57,7 +57,7 @@ namespace RHPsicotest.WebSite.Migrations
                             IdPosition = 1,
                             IdRole = 3,
                             Password = "TW15",
-                            RegistrationDate = "13/05/2023 06:05 PM"
+                            RegistrationDate = "09/06/2023 12:09 AM"
                         });
                 });
 
@@ -154,62 +154,158 @@ namespace RHPsicotest.WebSite.Migrations
                         new
                         {
                             IdFactor = 1,
-                            DescriptionFactor = "Ascendencia: Rasgo que se refiere a la dominancia e iniciativa en situaciones de grupo.",
-                            FactorName = "Asc."
+                            DescriptionFactor = "Rasgo que se refiere a la dominancia e iniciativa en situaciones de grupo.",
+                            FactorName = "Ascendencia"
                         },
                         new
                         {
                             IdFactor = 2,
-                            DescriptionFactor = "Responsabilidad: Rasgo que alude a la constancia y perseverancia en las tareas propuestas.",
-                            FactorName = "Resp."
+                            DescriptionFactor = "Rasgo que alude a la constancia y perseverancia en las tareas propuestas.",
+                            FactorName = "Responsabilidad"
                         },
                         new
                         {
                             IdFactor = 3,
-                            DescriptionFactor = "Estabilidad Emocional: Rasgo que refleja la ausencia de hipersensibilidad, ansiedad y tensión nerviosa.",
-                            FactorName = "Estab."
+                            DescriptionFactor = "Rasgo que refleja la ausencia de hipersensibilidad, ansiedad y tensión nerviosa.",
+                            FactorName = "Estabilidad Emocional"
                         },
                         new
                         {
                             IdFactor = 4,
-                            DescriptionFactor = "Sociabilidad: Rasgo que facilita el trato con los demás.",
-                            FactorName = "Soc."
+                            DescriptionFactor = "Rasgo que facilita el trato con los demás.",
+                            FactorName = "Sociabilidad"
                         },
                         new
                         {
                             IdFactor = 5,
                             DescriptionFactor = "Cautela: Es el tipo de conducta caracterizada por prever las situaciones o efectos de una decisión antes de actuar.",
-                            FactorName = "Caut."
+                            FactorName = "Cautela"
                         },
                         new
                         {
                             IdFactor = 6,
                             DescriptionFactor = "Originalidad: Rango de conducta que se manifiesta por la búsqueda de autenticidad en todo lo que hace.",
-                            FactorName = "Orig."
+                            FactorName = "Originalidad"
                         },
                         new
                         {
                             IdFactor = 7,
                             DescriptionFactor = "Comprensión: Grado en el cual somos capaces de interpretar o asimilar acontecimientos y hechos particulares o de la vida diaria.",
-                            FactorName = "Comp."
+                            FactorName = "Comprensión"
                         },
                         new
                         {
                             IdFactor = 8,
                             DescriptionFactor = "Vitalidad: Se dice de la energía psíquica o física que se agrega a cada actividad que se emprende.",
-                            FactorName = "Vital."
+                            FactorName = "Vitalidad"
                         },
                         new
                         {
                             IdFactor = 9,
                             DescriptionFactor = "Autoestima: Es la valoración positiva o negativa que uno hace de sí mismo.",
-                            FactorName = "Autoest."
+                            FactorName = "Autoestima"
                         },
                         new
                         {
                             IdFactor = 10,
                             DescriptionFactor = "",
                             FactorName = "Inteligencia"
+                        },
+                        new
+                        {
+                            IdFactor = 11,
+                            DescriptionFactor = "",
+                            FactorName = "A"
+                        },
+                        new
+                        {
+                            IdFactor = 12,
+                            DescriptionFactor = "",
+                            FactorName = "B"
+                        },
+                        new
+                        {
+                            IdFactor = 13,
+                            DescriptionFactor = "",
+                            FactorName = "C"
+                        },
+                        new
+                        {
+                            IdFactor = 14,
+                            DescriptionFactor = "",
+                            FactorName = "E"
+                        },
+                        new
+                        {
+                            IdFactor = 15,
+                            DescriptionFactor = "",
+                            FactorName = "F"
+                        },
+                        new
+                        {
+                            IdFactor = 16,
+                            DescriptionFactor = "",
+                            FactorName = "G"
+                        },
+                        new
+                        {
+                            IdFactor = 17,
+                            DescriptionFactor = "",
+                            FactorName = "H"
+                        },
+                        new
+                        {
+                            IdFactor = 18,
+                            DescriptionFactor = "",
+                            FactorName = "I"
+                        },
+                        new
+                        {
+                            IdFactor = 19,
+                            DescriptionFactor = "",
+                            FactorName = "L"
+                        },
+                        new
+                        {
+                            IdFactor = 20,
+                            DescriptionFactor = "",
+                            FactorName = "M"
+                        },
+                        new
+                        {
+                            IdFactor = 21,
+                            DescriptionFactor = "",
+                            FactorName = "N"
+                        },
+                        new
+                        {
+                            IdFactor = 22,
+                            DescriptionFactor = "",
+                            FactorName = "O"
+                        },
+                        new
+                        {
+                            IdFactor = 23,
+                            DescriptionFactor = "",
+                            FactorName = "Q1"
+                        },
+                        new
+                        {
+                            IdFactor = 24,
+                            DescriptionFactor = "",
+                            FactorName = "Q2"
+                        },
+                        new
+                        {
+                            IdFactor = 25,
+                            DescriptionFactor = "",
+                            FactorName = "Q3"
+                        },
+                        new
+                        {
+                            IdFactor = 26,
+                            DescriptionFactor = "",
+                            FactorName = "Q4"
                         });
                 });
 
@@ -314,7 +410,7 @@ namespace RHPsicotest.WebSite.Migrations
                         new
                         {
                             IdPosition = 1,
-                            CreationDate = "13/05/2023 06:05 PM",
+                            CreationDate = "09/06/2023 12:09 AM",
                             Department = "Tecnología de la Información",
                             PositionHigher = "Encargado de IT",
                             PositionName = "Desarrollador IT"
@@ -322,7 +418,7 @@ namespace RHPsicotest.WebSite.Migrations
                         new
                         {
                             IdPosition = 2,
-                            CreationDate = "13/05/2023 06:05 PM",
+                            CreationDate = "09/06/2023 12:09 AM",
                             Department = "Ventas",
                             PositionHigher = "Gerente Comercial",
                             PositionName = "Asesor de Venta"
@@ -464,9 +560,16 @@ namespace RHPsicotest.WebSite.Migrations
                         new
                         {
                             IdTest = 5,
-                            Link = "Test_16PF",
-                            NameTest = "16PF",
-                            Time = "45 min."
+                            Link = "Test_16PF_A",
+                            NameTest = "16PF Forma B",
+                            Time = "60 min."
+                        },
+                        new
+                        {
+                            IdTest = 6,
+                            Link = "Test_16PF_B",
+                            NameTest = "16PF Forma A",
+                            Time = "60 min."
                         });
                 });
 
@@ -533,7 +636,7 @@ namespace RHPsicotest.WebSite.Migrations
                             Email = "Wm25@gmail.com",
                             Name = "Werner Molina",
                             Password = "827ccb0eea8a706c4c34a16891f84e7b",
-                            RegistrationDate = "13/05/2023 06:05 PM"
+                            RegistrationDate = "09/06/2023 12:09 AM"
                         });
                 });
 

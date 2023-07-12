@@ -57,7 +57,7 @@ namespace RHPsicotest.WebSite.Migrations
                             IdPosition = 1,
                             IdRole = 3,
                             Password = "TW15",
-                            RegistrationDate = "06/07/2023 01:35 PM"
+                            RegistrationDate = "12/07/2023 11:54 AM"
                         });
                 });
 
@@ -335,73 +335,73 @@ namespace RHPsicotest.WebSite.Migrations
                         {
                             IdFactor = 31,
                             DescriptionFactor = "",
-                            FactorName = "I- Compresión"
+                            FactorName = "Disposición General para la Venta"
                         },
                         new
                         {
                             IdFactor = 32,
                             DescriptionFactor = "",
-                            FactorName = "II- Adaptabilidad"
+                            FactorName = "Receptividad"
                         },
                         new
                         {
                             IdFactor = 33,
                             DescriptionFactor = "",
-                            FactorName = "III- Control de sí mismo"
+                            FactorName = "Agresividad"
                         },
                         new
                         {
                             IdFactor = 34,
                             DescriptionFactor = "",
-                            FactorName = "IV- Tolerancia a la frustración"
+                            FactorName = "I- Compresión"
                         },
                         new
                         {
                             IdFactor = 35,
                             DescriptionFactor = "",
-                            FactorName = "V- Combatividad"
+                            FactorName = "II- Adaptabilidad"
                         },
                         new
                         {
                             IdFactor = 36,
                             DescriptionFactor = "",
-                            FactorName = "VI- Dominio"
+                            FactorName = "III- Control de sí mismo"
                         },
                         new
                         {
                             IdFactor = 37,
                             DescriptionFactor = "",
-                            FactorName = "VII- Seguridad"
+                            FactorName = "IV- Tolerancia a la frustración"
                         },
                         new
                         {
                             IdFactor = 38,
                             DescriptionFactor = "",
-                            FactorName = "VIII- Actividad"
+                            FactorName = "V- Combatividad"
                         },
                         new
                         {
                             IdFactor = 39,
                             DescriptionFactor = "",
-                            FactorName = "IX- Sociabilidad"
+                            FactorName = "VI- Dominio"
                         },
                         new
                         {
                             IdFactor = 40,
                             DescriptionFactor = "",
-                            FactorName = "Disposición General para la Venta"
+                            FactorName = "VII- Seguridad"
                         },
                         new
                         {
                             IdFactor = 41,
                             DescriptionFactor = "",
-                            FactorName = "Receptividad"
+                            FactorName = "VIII- Actividad"
                         },
                         new
                         {
                             IdFactor = 42,
                             DescriptionFactor = "",
-                            FactorName = "Agresividad"
+                            FactorName = "IX- Sociabilidad"
                         });
                 });
 
@@ -506,7 +506,7 @@ namespace RHPsicotest.WebSite.Migrations
                         new
                         {
                             IdPosition = 1,
-                            CreationDate = "06/07/2023 01:35 PM",
+                            CreationDate = "12/07/2023 11:54 AM",
                             Department = "Tecnología de la Información",
                             PositionHigher = "Encargado de IT",
                             PositionName = "Desarrollador IT"
@@ -514,7 +514,7 @@ namespace RHPsicotest.WebSite.Migrations
                         new
                         {
                             IdPosition = 2,
-                            CreationDate = "06/07/2023 01:35 PM",
+                            CreationDate = "12/07/2023 11:54 AM",
                             Department = "Ventas",
                             PositionHigher = "Gerente Comercial",
                             PositionName = "Asesor de Venta"
@@ -739,7 +739,7 @@ namespace RHPsicotest.WebSite.Migrations
                             Email = "Wm25@gmail.com",
                             Name = "Werner Molina",
                             Password = "827ccb0eea8a706c4c34a16891f84e7b",
-                            RegistrationDate = "06/07/2023 01:35 PM"
+                            RegistrationDate = "12/07/2023 11:54 AM"
                         });
                 });
 

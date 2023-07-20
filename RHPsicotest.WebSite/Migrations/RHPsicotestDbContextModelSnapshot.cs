@@ -29,6 +29,9 @@ namespace RHPsicotest.WebSite.Migrations
                     b.Property<string>("Email")
                         .HasColumnType("nvarchar(max)");
 
+                    b.Property<string>("EmailNormalized")
+                        .HasColumnType("nvarchar(max)");
+
                     b.Property<int>("IdPosition")
                         .HasColumnType("int");
 
@@ -54,10 +57,11 @@ namespace RHPsicotest.WebSite.Migrations
                         {
                             IdCandidate = 1,
                             Email = "ml22002@esfe.agape.edu.sv",
+                            EmailNormalized = "ML22002@ESFE.AGAPE.EDU.SV",
                             IdPosition = 1,
                             IdRole = 3,
                             Password = "TW15",
-                            RegistrationDate = "12/07/2023 11:54 AM"
+                            RegistrationDate = "20/07/2023 04:45 PM"
                         });
                 });
 
@@ -140,9 +144,6 @@ namespace RHPsicotest.WebSite.Migrations
                         .HasColumnType("int")
                         .UseIdentityColumn();
 
-                    b.Property<string>("DescriptionFactor")
-                        .HasColumnType("nvarchar(max)");
-
                     b.Property<string>("FactorName")
                         .HasColumnType("nvarchar(max)");
 
@@ -154,253 +155,211 @@ namespace RHPsicotest.WebSite.Migrations
                         new
                         {
                             IdFactor = 1,
-                            DescriptionFactor = "Rasgo que se refiere a la dominancia e iniciativa en situaciones de grupo.",
                             FactorName = "Ascendencia"
                         },
                         new
                         {
                             IdFactor = 2,
-                            DescriptionFactor = "Rasgo que alude a la constancia y perseverancia en las tareas propuestas.",
                             FactorName = "Responsabilidad"
                         },
                         new
                         {
                             IdFactor = 3,
-                            DescriptionFactor = "Rasgo que refleja la ausencia de hipersensibilidad, ansiedad y tensión nerviosa.",
                             FactorName = "Estabilidad Emocional"
                         },
                         new
                         {
                             IdFactor = 4,
-                            DescriptionFactor = "Rasgo que facilita el trato con los demás.",
                             FactorName = "Sociabilidad"
                         },
                         new
                         {
                             IdFactor = 5,
-                            DescriptionFactor = "Cautela: Es el tipo de conducta caracterizada por prever las situaciones o efectos de una decisión antes de actuar.",
                             FactorName = "Cautela"
                         },
                         new
                         {
                             IdFactor = 6,
-                            DescriptionFactor = "Originalidad: Rango de conducta que se manifiesta por la búsqueda de autenticidad en todo lo que hace.",
                             FactorName = "Originalidad"
                         },
                         new
                         {
                             IdFactor = 7,
-                            DescriptionFactor = "Comprensión: Grado en el cual somos capaces de interpretar o asimilar acontecimientos y hechos particulares o de la vida diaria.",
                             FactorName = "Comprensión"
                         },
                         new
                         {
                             IdFactor = 8,
-                            DescriptionFactor = "Vitalidad: Se dice de la energía psíquica o física que se agrega a cada actividad que se emprende.",
                             FactorName = "Vitalidad"
                         },
                         new
                         {
                             IdFactor = 9,
-                            DescriptionFactor = "Autoestima: Es la valoración positiva o negativa que uno hace de sí mismo.",
                             FactorName = "Autoestima"
                         },
                         new
                         {
                             IdFactor = 10,
-                            DescriptionFactor = "",
                             FactorName = "Inteligencia"
                         },
                         new
                         {
                             IdFactor = 11,
-                            DescriptionFactor = "",
                             FactorName = "A"
                         },
                         new
                         {
                             IdFactor = 12,
-                            DescriptionFactor = "",
                             FactorName = "B"
                         },
                         new
                         {
                             IdFactor = 13,
-                            DescriptionFactor = "",
                             FactorName = "C"
                         },
                         new
                         {
                             IdFactor = 14,
-                            DescriptionFactor = "",
                             FactorName = "E"
                         },
                         new
                         {
                             IdFactor = 15,
-                            DescriptionFactor = "",
                             FactorName = "F"
                         },
                         new
                         {
                             IdFactor = 16,
-                            DescriptionFactor = "",
                             FactorName = "G"
                         },
                         new
                         {
                             IdFactor = 17,
-                            DescriptionFactor = "",
                             FactorName = "H"
                         },
                         new
                         {
                             IdFactor = 18,
-                            DescriptionFactor = "",
                             FactorName = "I"
                         },
                         new
                         {
                             IdFactor = 19,
-                            DescriptionFactor = "",
                             FactorName = "L"
                         },
                         new
                         {
                             IdFactor = 20,
-                            DescriptionFactor = "",
                             FactorName = "M"
                         },
                         new
                         {
                             IdFactor = 21,
-                            DescriptionFactor = "",
                             FactorName = "N"
                         },
                         new
                         {
                             IdFactor = 22,
-                            DescriptionFactor = "",
                             FactorName = "O"
                         },
                         new
                         {
                             IdFactor = 23,
-                            DescriptionFactor = "",
                             FactorName = "Q1"
                         },
                         new
                         {
                             IdFactor = 24,
-                            DescriptionFactor = "",
                             FactorName = "Q2"
                         },
                         new
                         {
                             IdFactor = 25,
-                            DescriptionFactor = "",
                             FactorName = "Q3"
                         },
                         new
                         {
                             IdFactor = 26,
-                            DescriptionFactor = "",
                             FactorName = "Q4"
                         },
                         new
                         {
                             IdFactor = 27,
-                            DescriptionFactor = "",
                             FactorName = "QI"
                         },
                         new
                         {
                             IdFactor = 28,
-                            DescriptionFactor = "",
                             FactorName = "QII"
                         },
                         new
                         {
                             IdFactor = 29,
-                            DescriptionFactor = "",
                             FactorName = "QIII"
                         },
                         new
                         {
                             IdFactor = 30,
-                            DescriptionFactor = "",
                             FactorName = "QIV"
                         },
                         new
                         {
                             IdFactor = 31,
-                            DescriptionFactor = "",
                             FactorName = "Disposición General para la Venta"
                         },
                         new
                         {
                             IdFactor = 32,
-                            DescriptionFactor = "",
                             FactorName = "Receptividad"
                         },
                         new
                         {
                             IdFactor = 33,
-                            DescriptionFactor = "",
                             FactorName = "Agresividad"
                         },
                         new
                         {
                             IdFactor = 34,
-                            DescriptionFactor = "",
                             FactorName = "I- Compresión"
                         },
                         new
                         {
                             IdFactor = 35,
-                            DescriptionFactor = "",
                             FactorName = "II- Adaptabilidad"
                         },
                         new
                         {
                             IdFactor = 36,
-                            DescriptionFactor = "",
                             FactorName = "III- Control de sí mismo"
                         },
                         new
                         {
                             IdFactor = 37,
-                            DescriptionFactor = "",
                             FactorName = "IV- Tolerancia a la frustración"
                         },
                         new
                         {
                             IdFactor = 38,
-                            DescriptionFactor = "",
                             FactorName = "V- Combatividad"
                         },
                         new
                         {
                             IdFactor = 39,
-                            DescriptionFactor = "",
                             FactorName = "VI- Dominio"
                         },
                         new
                         {
                             IdFactor = 40,
-                            DescriptionFactor = "",
                             FactorName = "VII- Seguridad"
                         },
                         new
                         {
                             IdFactor = 41,
-                            DescriptionFactor = "",
                             FactorName = "VIII- Actividad"
                         },
                         new
                         {
                             IdFactor = 42,
-                            DescriptionFactor = "",
                             FactorName = "IX- Sociabilidad"
                         });
                 });
@@ -506,7 +465,7 @@ namespace RHPsicotest.WebSite.Migrations
                         new
                         {
                             IdPosition = 1,
-                            CreationDate = "12/07/2023 11:54 AM",
+                            CreationDate = "20/07/2023 04:45 PM",
                             Department = "Tecnología de la Información",
                             PositionHigher = "Encargado de IT",
                             PositionName = "Desarrollador IT"
@@ -514,7 +473,7 @@ namespace RHPsicotest.WebSite.Migrations
                         new
                         {
                             IdPosition = 2,
-                            CreationDate = "12/07/2023 11:54 AM",
+                            CreationDate = "20/07/2023 04:45 PM",
                             Department = "Ventas",
                             PositionHigher = "Gerente Comercial",
                             PositionName = "Asesor de Venta"
@@ -560,6 +519,9 @@ namespace RHPsicotest.WebSite.Migrations
                     b.Property<string>("RoleName")
                         .HasColumnType("nvarchar(max)");
 
+                    b.Property<string>("RoleNameNormalized")
+                        .HasColumnType("nvarchar(max)");
+
                     b.HasKey("IdRole");
 
                     b.ToTable("Role");
@@ -568,17 +530,20 @@ namespace RHPsicotest.WebSite.Migrations
                         new
                         {
                             IdRole = 1,
-                            RoleName = "Super-Admin"
+                            RoleName = "Super-Admin",
+                            RoleNameNormalized = "SUPER-ADMIN"
                         },
                         new
                         {
                             IdRole = 2,
-                            RoleName = "Administrador"
+                            RoleName = "Candidato",
+                            RoleNameNormalized = "CANDIDATO"
                         },
                         new
                         {
                             IdRole = 3,
-                            RoleName = "Candidato"
+                            RoleName = "Administrador",
+                            RoleNameNormalized = "ADMINISTRADOR"
                         });
                 });
 
@@ -719,6 +684,9 @@ namespace RHPsicotest.WebSite.Migrations
                     b.Property<string>("Email")
                         .HasColumnType("nvarchar(max)");
 
+                    b.Property<string>("EmailNormalized")
+                        .HasColumnType("nvarchar(max)");
+
                     b.Property<string>("Name")
                         .HasColumnType("nvarchar(max)");
 
@@ -737,9 +705,10 @@ namespace RHPsicotest.WebSite.Migrations
                         {
                             IdUser = 1,
                             Email = "Wm25@gmail.com",
+                            EmailNormalized = "WM25@GMAIL.COM",
                             Name = "Werner Molina",
                             Password = "827ccb0eea8a706c4c34a16891f84e7b",
-                            RegistrationDate = "12/07/2023 11:54 AM"
+                            RegistrationDate = "20/07/2023 04:45 PM"
                         });
                 });
 

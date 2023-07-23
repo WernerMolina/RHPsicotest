@@ -61,7 +61,7 @@ namespace RHPsicotest.WebSite.Migrations
                             IdPosition = 1,
                             IdRole = 2,
                             Password = "TW15",
-                            RegistrationDate = "22/07/2023 05:57 PM"
+                            RegistrationDate = "22/07/2023 08:54 PM"
                         });
                 });
 
@@ -377,6 +377,9 @@ namespace RHPsicotest.WebSite.Migrations
                     b.Property<string>("PermissionName")
                         .HasColumnType("nvarchar(max)");
 
+                    b.Property<string>("PermissionNamePolicy")
+                        .HasColumnType("nvarchar(max)");
+
                     b.HasKey("IdPermission");
 
                     b.ToTable("Permission");
@@ -385,140 +388,170 @@ namespace RHPsicotest.WebSite.Migrations
                         new
                         {
                             IdPermission = 1,
-                            Assigned = "Adminitradores",
-                            PermissionName = "Lista-Usuarios"
+                            Assigned = "Administradores",
+                            PermissionName = "Ver Lista de Usuarios",
+                            PermissionNamePolicy = "Lista-Usuarios"
                         },
                         new
                         {
                             IdPermission = 2,
-                            Assigned = "Adminitradores",
-                            PermissionName = "Crear-Usuario"
+                            Assigned = "Administradores",
+                            PermissionName = "Crear Usuarios",
+                            PermissionNamePolicy = "Crear-Usuario"
                         },
                         new
                         {
                             IdPermission = 3,
-                            Assigned = "Adminitradores",
-                            PermissionName = "Editar-Usuario"
+                            Assigned = "Administradores",
+                            PermissionName = "Editar Usuarios",
+                            PermissionNamePolicy = "Editar-Usuario"
                         },
                         new
                         {
                             IdPermission = 4,
-                            Assigned = "Adminitradores",
-                            PermissionName = "Eliminar-Usuario"
+                            Assigned = "Administradores",
+                            PermissionName = "Eliminar Usuarios",
+                            PermissionNamePolicy = "Eliminar-Usuario"
                         },
                         new
                         {
                             IdPermission = 5,
-                            Assigned = "Adminitradores",
-                            PermissionName = "Lista-Roles"
+                            Assigned = "Administradores",
+                            PermissionName = "Ver Lista de Roles",
+                            PermissionNamePolicy = "Lista-Roles"
                         },
                         new
                         {
                             IdPermission = 6,
-                            Assigned = "Adminitradores",
-                            PermissionName = "Crear-Rol"
+                            Assigned = "Administradores",
+                            PermissionName = "Crear Roles",
+                            PermissionNamePolicy = "Crear-Rol"
                         },
                         new
                         {
                             IdPermission = 7,
-                            Assigned = "Adminitradores",
-                            PermissionName = "Editar-Role"
+                            Assigned = "Administradores",
+                            PermissionName = "Editar Roles",
+                            PermissionNamePolicy = "Editar-Rol"
                         },
                         new
                         {
                             IdPermission = 8,
-                            Assigned = "Adminitradores",
-                            PermissionName = "Eliminar-Rol"
+                            Assigned = "Administradores",
+                            PermissionName = "Eliminar Roles",
+                            PermissionNamePolicy = "Eliminar-Rol"
                         },
                         new
                         {
                             IdPermission = 9,
-                            Assigned = "Adminitradores",
-                            PermissionName = "Lista-Candidatos"
+                            Assigned = "Administradores",
+                            PermissionName = "Ver Lista de Candidatos",
+                            PermissionNamePolicy = "Lista-Candidatos"
                         },
                         new
                         {
                             IdPermission = 10,
-                            Assigned = "Adminitradores",
-                            PermissionName = "Crear-Candidato"
+                            Assigned = "Administradores",
+                            PermissionName = "Crear Candidatos",
+                            PermissionNamePolicy = "Crear-Candidato"
                         },
                         new
                         {
                             IdPermission = 11,
-                            Assigned = "Adminitradores",
-                            PermissionName = "Eliminar-Candidato"
+                            Assigned = "Administradores",
+                            PermissionName = "Eliminar Candidatos",
+                            PermissionNamePolicy = "Eliminar-Candidato"
                         },
                         new
                         {
                             IdPermission = 12,
-                            Assigned = "Adminitradores",
-                            PermissionName = "Reenviar-Correo"
+                            Assigned = "Administradores",
+                            PermissionName = "Reenviar Correos",
+                            PermissionNamePolicy = "Reenviar-Correo"
                         },
                         new
                         {
                             IdPermission = 13,
-                            Assigned = "Adminitradores",
-                            PermissionName = "Lista-Expedientes"
+                            Assigned = "Administradores",
+                            PermissionName = "Ver Lista de Expedientes",
+                            PermissionNamePolicy = "Lista-Expedientes"
                         },
                         new
                         {
                             IdPermission = 14,
-                            Assigned = "Adminitradores",
-                            PermissionName = "Editar-Expediente"
+                            Assigned = "Administradores",
+                            PermissionName = "Editar Expedientes",
+                            PermissionNamePolicy = "Editar-Expediente"
                         },
                         new
                         {
                             IdPermission = 15,
-                            Assigned = "Adminitradores",
-                            PermissionName = "Ver-Curriculums"
+                            Assigned = "Administradores",
+                            PermissionName = "Ver Curriculums",
+                            PermissionNamePolicy = "Ver-Curriculums"
                         },
                         new
                         {
                             IdPermission = 16,
-                            Assigned = "Adminitradores",
-                            PermissionName = "Ver-Reportes"
+                            Assigned = "Administradores",
+                            PermissionName = "Ver Reportes",
+                            PermissionNamePolicy = "Ver-Reportes"
                         },
                         new
                         {
                             IdPermission = 17,
-                            Assigned = "Adminitradores",
-                            PermissionName = "Lista-Puestos"
+                            Assigned = "Administradores",
+                            PermissionName = "Ver Lista de Puestos",
+                            PermissionNamePolicy = "Lista-Puestos"
                         },
                         new
                         {
                             IdPermission = 18,
-                            Assigned = "Adminitradores",
-                            PermissionName = "Crear-Puesto"
+                            Assigned = "Administradores",
+                            PermissionName = "Crear Puestos",
+                            PermissionNamePolicy = "Crear-Puesto"
                         },
                         new
                         {
                             IdPermission = 19,
-                            Assigned = "Adminitradores",
-                            PermissionName = "Editar-Puesto"
+                            Assigned = "Administradores",
+                            PermissionName = "Editar Puestos",
+                            PermissionNamePolicy = "Editar-Puesto"
                         },
                         new
                         {
                             IdPermission = 20,
-                            Assigned = "Adminitradores",
-                            PermissionName = "Eliminar-Puesto"
+                            Assigned = "Administradores",
+                            PermissionName = "Eliminar Puestos",
+                            PermissionNamePolicy = "Eliminar-Puesto"
                         },
                         new
                         {
                             IdPermission = 21,
                             Assigned = "Candidatos",
-                            PermissionName = "Crear-Expediente"
+                            PermissionName = "Crear Expediente",
+                            PermissionNamePolicy = "Crear-Expediente"
                         },
                         new
                         {
                             IdPermission = 22,
                             Assigned = "Candidatos",
-                            PermissionName = "Confirmar-Politicas"
+                            PermissionName = "Confirmar Políticas",
+                            PermissionNamePolicy = "Confirmar-Politicas"
                         },
                         new
                         {
                             IdPermission = 23,
                             Assigned = "Candidatos",
-                            PermissionName = "Pruebas-Asignadas"
+                            PermissionName = "Pruebas Asignadas",
+                            PermissionNamePolicy = "Pruebas-Asignadas"
+                        },
+                        new
+                        {
+                            IdPermission = 24,
+                            Assigned = "Administradores",
+                            PermissionName = "Acceso a Dashboard",
+                            PermissionNamePolicy = "Dashboard"
                         });
                 });
 
@@ -556,6 +589,121 @@ namespace RHPsicotest.WebSite.Migrations
                         {
                             IdPermission = 4,
                             IdRole = 1
+                        },
+                        new
+                        {
+                            IdPermission = 5,
+                            IdRole = 1
+                        },
+                        new
+                        {
+                            IdPermission = 6,
+                            IdRole = 1
+                        },
+                        new
+                        {
+                            IdPermission = 7,
+                            IdRole = 1
+                        },
+                        new
+                        {
+                            IdPermission = 8,
+                            IdRole = 1
+                        },
+                        new
+                        {
+                            IdPermission = 9,
+                            IdRole = 1
+                        },
+                        new
+                        {
+                            IdPermission = 10,
+                            IdRole = 1
+                        },
+                        new
+                        {
+                            IdPermission = 11,
+                            IdRole = 1
+                        },
+                        new
+                        {
+                            IdPermission = 12,
+                            IdRole = 1
+                        },
+                        new
+                        {
+                            IdPermission = 13,
+                            IdRole = 1
+                        },
+                        new
+                        {
+                            IdPermission = 14,
+                            IdRole = 1
+                        },
+                        new
+                        {
+                            IdPermission = 15,
+                            IdRole = 1
+                        },
+                        new
+                        {
+                            IdPermission = 16,
+                            IdRole = 1
+                        },
+                        new
+                        {
+                            IdPermission = 17,
+                            IdRole = 1
+                        },
+                        new
+                        {
+                            IdPermission = 18,
+                            IdRole = 1
+                        },
+                        new
+                        {
+                            IdPermission = 19,
+                            IdRole = 1
+                        },
+                        new
+                        {
+                            IdPermission = 20,
+                            IdRole = 1
+                        },
+                        new
+                        {
+                            IdPermission = 21,
+                            IdRole = 1
+                        },
+                        new
+                        {
+                            IdPermission = 22,
+                            IdRole = 1
+                        },
+                        new
+                        {
+                            IdPermission = 23,
+                            IdRole = 1
+                        },
+                        new
+                        {
+                            IdPermission = 24,
+                            IdRole = 1
+                        },
+                        new
+                        {
+                            IdPermission = 21,
+                            IdRole = 2
+                        },
+                        new
+                        {
+                            IdPermission = 22,
+                            IdRole = 2
+                        },
+                        new
+                        {
+                            IdPermission = 23,
+                            IdRole = 2
                         });
                 });
 
@@ -586,7 +734,7 @@ namespace RHPsicotest.WebSite.Migrations
                         new
                         {
                             IdPosition = 1,
-                            CreationDate = "22/07/2023 05:57 PM",
+                            CreationDate = "22/07/2023 08:54 PM",
                             Department = "Tecnología de la Información",
                             PositionHigher = "Encargado de IT",
                             PositionName = "Desarrollador IT"
@@ -594,7 +742,7 @@ namespace RHPsicotest.WebSite.Migrations
                         new
                         {
                             IdPosition = 2,
-                            CreationDate = "22/07/2023 05:57 PM",
+                            CreationDate = "22/07/2023 08:54 PM",
                             Department = "Ventas",
                             PositionHigher = "Gerente Comercial",
                             PositionName = "Asesor de Venta"
@@ -829,7 +977,7 @@ namespace RHPsicotest.WebSite.Migrations
                             EmailNormalized = "WM25@GMAIL.COM",
                             Name = "Werner Molina",
                             Password = "827ccb0eea8a706c4c34a16891f84e7b",
-                            RegistrationDate = "22/07/2023 05:57 PM"
+                            RegistrationDate = "22/07/2023 08:54 PM"
                         });
                 });
 

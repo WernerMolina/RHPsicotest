@@ -1,12 +1,12 @@
 ﻿using System.Collections.Generic;
 using System.ComponentModel.DataAnnotations;
+using System.Runtime.Serialization;
+using System.Xml.Linq;
 
-namespace RHPsicotest.WebSite.ViewModels.User
+namespace RHPsicotest.WebSite.ViewModels
 {
-    public class UserUpdateVM
+    public class UserVM
     {
-        public int IdUser { get; set; }
-
         [Display(Name = "Nombre")]
         [Required(ErrorMessage = "Requerido")]
         public string Name { get; set; }
@@ -17,6 +17,7 @@ namespace RHPsicotest.WebSite.ViewModels.User
         public string Email { get; set; }
 
         [Display(Name = "Contraseña")]
+        [Required(ErrorMessage = "Requerido")]
         public string Password { get; set; }
 
         public List<int> RolesId { get; set; }

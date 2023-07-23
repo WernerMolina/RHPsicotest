@@ -1,6 +1,6 @@
 ﻿using System.ComponentModel.DataAnnotations;
 
-namespace RHPsicotest.WebSite.ViewModels.Candidate
+namespace RHPsicotest.WebSite.ViewModels
 {
     public class CandidateSendVM
     {

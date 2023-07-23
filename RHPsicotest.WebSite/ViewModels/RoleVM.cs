@@ -1,7 +1,7 @@
 ﻿using System.Collections.Generic;
 using System.ComponentModel.DataAnnotations;
 
-namespace RHPsicotest.WebSite.ViewModels.Role
+namespace RHPsicotest.WebSite.ViewModels
 {
     public class RoleVM
     {

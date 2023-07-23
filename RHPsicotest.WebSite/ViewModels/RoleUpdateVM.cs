@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using System.ComponentModel.DataAnnotations;
 using System.Xml.Linq;
 
-namespace RHPsicotest.WebSite.ViewModels.Role
+namespace RHPsicotest.WebSite.ViewModels
 {
     public class RoleUpdateVM
     {

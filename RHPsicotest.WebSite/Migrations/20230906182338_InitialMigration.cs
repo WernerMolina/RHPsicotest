@@ -301,15 +301,47 @@ namespace RHPsicotest.WebSite.Migrations
                 values: new object[,]
                 {
                     { 1, "Ascendencia" },
+                    { 24, "Q2" },
+                    { 25, "Q3" },
+                    { 26, "Q4" },
+                    { 27, "QI" },
+                    { 28, "QII" },
+                    { 29, "QIII" },
+                    { 30, "QIV" },
+                    { 31, "Disposición General para la Venta" },
+                    { 23, "Q1" },
+                    { 32, "Receptividad" },
+                    { 34, "I- Compresión" },
+                    { 35, "II- Adaptabilidad" },
+                    { 36, "III- Control de sí mismo" },
+                    { 38, "V- Combatividad" },
+                    { 39, "VI- Dominio" },
+                    { 40, "VII- Seguridad" },
+                    { 41, "VIII- Actividad" },
+                    { 42, "IX- Sociabilidad" },
+                    { 33, "Agresividad" },
+                    { 22, "O" },
+                    { 37, "IV- Tolerancia a la frustración" },
+                    { 20, "M" },
+                    { 21, "N" },
                     { 2, "Responsabilidad" },
                     { 3, "Estabilidad Emocional" },
                     { 4, "Sociabilidad" },
                     { 5, "Cautela" },
-                    { 6, "Originalidad" },
                     { 7, "Comprensión" },
                     { 8, "Vitalidad" },
                     { 9, "Autoestima" },
-                    { 10, "Inteligencia" }
+                    { 10, "Inteligencia" },
+                    { 6, "Originalidad" },
+                    { 12, "B" },
+                    { 13, "C" },
+                    { 14, "E" },
+                    { 15, "F" },
+                    { 16, "G" },
+                    { 17, "H" },
+                    { 18, "I" },
+                    { 11, "A" },
+                    { 19, "L" }
                 });
 
             migrationBuilder.InsertData(
@@ -321,25 +353,25 @@ namespace RHPsicotest.WebSite.Migrations
                     { 16, "Administradores", "Ver Reportes", "Ver-Reportes" },
                     { 17, "Administradores", "Ver Lista de Puestos", "Lista-Puestos" },
                     { 18, "Administradores", "Crear Puestos", "Crear-Puesto" },
-                    { 23, "Candidatos", "Pruebas Asignadas", "Pruebas-Asignadas" },
+                    { 22, "Candidatos", "Confirmar Políticas", "Confirmar-Politicas" },
                     { 20, "Administradores", "Eliminar Puestos", "Eliminar-Puesto" },
                     { 21, "Candidatos", "Crear Expediente", "Crear-Expediente" },
-                    { 22, "Candidatos", "Confirmar Políticas", "Confirmar-Politicas" },
                     { 14, "Administradores", "Editar Expedientes", "Editar-Expediente" },
+                    { 23, "Candidatos", "Pruebas Asignadas", "Pruebas-Asignadas" },
                     { 19, "Administradores", "Editar Puestos", "Editar-Puesto" },
                     { 13, "Administradores", "Ver Lista de Expedientes", "Lista-Expedientes" },
-                    { 11, "Administradores", "Eliminar Candidatos", "Eliminar-Candidato" },
-                    { 2, "Administradores", "Crear Usuarios", "Crear-Usuario" },
-                    { 10, "Administradores", "Crear Candidatos", "Crear-Candidato" },
-                    { 9, "Administradores", "Ver Lista de Candidatos", "Lista-Candidatos" },
-                    { 8, "Administradores", "Eliminar Roles", "Eliminar-Rol" },
-                    { 7, "Administradores", "Editar Roles", "Editar-Rol" },
                     { 6, "Administradores", "Crear Roles", "Crear-Rol" },
-                    { 5, "Administradores", "Ver Lista de Roles", "Lista-Roles" },
-                    { 4, "Administradores", "Eliminar Usuarios", "Eliminar-Usuario" },
-                    { 3, "Administradores", "Editar Usuarios", "Editar-Usuario" },
+                    { 11, "Administradores", "Eliminar Candidatos", "Eliminar-Candidato" },
                     { 12, "Administradores", "Reenviar Correos", "Reenviar-Correo" },
-                    { 1, "Administradores", "Ver Lista de Usuarios", "Lista-Usuarios" }
+                    { 2, "Administradores", "Crear Usuarios", "Crear-Usuario" },
+                    { 3, "Administradores", "Editar Usuarios", "Editar-Usuario" },
+                    { 4, "Administradores", "Eliminar Usuarios", "Eliminar-Usuario" },
+                    { 1, "Administradores", "Ver Lista de Usuarios", "Lista-Usuarios" },
+                    { 7, "Administradores", "Editar Roles", "Editar-Rol" },
+                    { 8, "Administradores", "Eliminar Roles", "Eliminar-Rol" },
+                    { 9, "Administradores", "Ver Lista de Candidatos", "Lista-Candidatos" },
+                    { 10, "Administradores", "Crear Candidatos", "Crear-Candidato" },
+                    { 5, "Administradores", "Ver Lista de Roles", "Lista-Roles" }
                 });
 
             migrationBuilder.InsertData(
@@ -358,7 +390,8 @@ namespace RHPsicotest.WebSite.Migrations
                 {
                     { 1, "Test_PPGIPG", "PPG-IPG", "45 min." },
                     { 2, "Test_OTIS", "OTIS", "45 min." },
-                    { 3, "Test_Dominos", "Dominos", "60 min." }
+                    { 3, "Test_Dominos", "Dominos", "60 min." },
+                    { 4, "Test_IPV", "IPV", "45 min." }
                 });
 
             migrationBuilder.InsertData(
@@ -366,9 +399,9 @@ namespace RHPsicotest.WebSite.Migrations
                 columns: new[] { "IdUser", "Email", "EmailNormalized", "Name", "Password", "RegistrationDate" },
                 values: new object[,]
                 {
-                    { 2, "rosy.vasquez@consulightpf.net", "ROSY.VASQUEZ@CONSULIGHTPF.NET", "Rosy Hernández", "827ccb0eea8a706c4c34a16891f84e7b", "26/07/2023 11:26 AM" },
-                    { 1, "Wm25@gmail.com", "WM25@GMAIL.COM", "Werner Molina", "827ccb0eea8a706c4c34a16891f84e7b", "26/07/2023 11:26 AM" },
-                    { 3, "roberto.ramirez@consulightpf.net", "ROBERTO.RAMIREZ@CONSULIGHTPF.NET", "Roberto", "827ccb0eea8a706c4c34a16891f84e7b", "26/07/2023 11:26 AM" }
+                    { 2, "rosy.vasquez@consulightpf.net", "ROSY.VASQUEZ@CONSULIGHTPF.NET", "Rosy Hernández", "827ccb0eea8a706c4c34a16891f84e7b", "06/09/2023 12:23 PM" },
+                    { 1, "Wm25@gmail.com", "WM25@GMAIL.COM", "Werner Molina", "827ccb0eea8a706c4c34a16891f84e7b", "06/09/2023 12:23 PM" },
+                    { 3, "roberto.ramirez@consulightpf.net", "ROBERTO.RAMIREZ@CONSULIGHTPF.NET", "Roberto", "827ccb0eea8a706c4c34a16891f84e7b", "06/09/2023 12:23 PM" }
                 });
 
             migrationBuilder.InsertData(

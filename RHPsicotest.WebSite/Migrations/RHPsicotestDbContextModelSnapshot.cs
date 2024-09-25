@@ -93,6 +93,9 @@ namespace RHPsicotest.WebSite.Migrations
                     b.Property<string>("EvaluationDate")
                         .HasColumnType("nvarchar(max)");
 
+                    b.Property<string>("FileName")
+                        .HasColumnType("nvarchar(max)");
+
                     b.Property<string>("Gender")
                         .HasColumnType("nvarchar(max)");
 
@@ -903,7 +906,7 @@ namespace RHPsicotest.WebSite.Migrations
                             EmailNormalized = "WM25@GMAIL.COM",
                             Name = "Werner Molina",
                             Password = "827ccb0eea8a706c4c34a16891f84e7b",
-                            RegistrationDate = "06/09/2023 12:23 PM"
+                            RegistrationDate = "23/09/2024 05:37 PM"
                         },
                         new
                         {
@@ -912,7 +915,7 @@ namespace RHPsicotest.WebSite.Migrations
                             EmailNormalized = "ROSY.VASQUEZ@CONSULIGHTPF.NET",
                             Name = "Rosy Hernández",
                             Password = "827ccb0eea8a706c4c34a16891f84e7b",
-                            RegistrationDate = "06/09/2023 12:23 PM"
+                            RegistrationDate = "23/09/2024 05:37 PM"
                         },
                         new
                         {
@@ -921,7 +924,7 @@ namespace RHPsicotest.WebSite.Migrations
                             EmailNormalized = "ROBERTO.RAMIREZ@CONSULIGHTPF.NET",
                             Name = "Roberto",
                             Password = "827ccb0eea8a706c4c34a16891f84e7b",
-                            RegistrationDate = "06/09/2023 12:23 PM"
+                            RegistrationDate = "23/09/2024 05:37 PM"
                         });
                 });
 

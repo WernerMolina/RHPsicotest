@@ -37,11 +37,6 @@ namespace RHPsicotest.WebSite
             services.AddDbContextPool<RHPsicotestDbContext>(option =>
             option.UseSqlServer(Configuration.GetConnectionString("RHPsicotestConnection")));
 
-            services.AddDbContextPool<RHPV1DbContext>(option =>
-            option.UseSqlServer(Configuration.GetConnectionString("RHPsicotestV1Connection")));
-
-            services.AddDbContextPool<RHPV2DbContext>(option =>
-            option.UseSqlServer(Configuration.GetConnectionString("RHPsicotestV2Connection")));
 
             services.AddScoped<DbContext, RHPsicotestDbContext>();
             services.AddScoped<DbContext, RHPV1DbContext>();

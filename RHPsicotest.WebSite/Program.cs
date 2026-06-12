@@ -8,13 +8,13 @@ namespace RHPsicotest.WebSite
     {
         public static void Main(string[] args)
         {
-            var host = CreateHostBuilder(args).Build();
+            IHost host = CreateHostBuilder(args).Build();
 
-            if (!Directory.Exists(Path.GetFullPath("Z_CVs")))
-            {
-                Directory.CreateDirectory(Path.GetFullPath("Z_CVs"));
-            }
+            string path = Path.GetFullPath("Z_CVs");
 
+            if (!Directory.Exists(path))
+                Directory.CreateDirectory(path);
+                
             host.Run();
         }
 

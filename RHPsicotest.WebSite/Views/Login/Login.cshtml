@@ -8,27 +8,25 @@
 
 <div class="row d-flex justify-content-center mt-5">
     <form class="col-12 col-md-8 col-lg-5 px-3" asp-action="Login" asp-controller="Login" method="POST" enctype="multipart/form-data">
-        
-        <div class="col-12">
+        <div class="col-12 mb-4">
             <label asp-for="Email" class="fs-5 fw-semibold px-2"></label>
-            <input asp-for="Email" id="email"  class="form-control" />
+            <input asp-for="Email" id="email" class="form-control" />
             <span asp-validation-for="Email"></span>
         </div>
-        <div class="col-12 mt-3">
+        <div class="col-12 mb-4">
             <label asp-for="Password" class="fs-5 fw-semibold px-2"></label>
             <input asp-for="Password" id="pass" class="form-control" />
             <span asp-validation-for="Password"></span>
         </div>
-        <div class="col-12 my-2 text-center">
-            @if (ViewBag.Error != null)
-            {
-                <span class="text-danger fw-bold">@ViewBag.Error</span>
-            }
+        @if ((ViewBag.Error != null))
+        {
+            <div class="col-12 mb-4 text-center">
+                <span class="text-danger fw-bold">@ViewBag.Error afdafdfds</span>
+            </div>
+        }
+        <div class="col-12 text-center">
+            <button type="submit" class="btn btn-primary col-12 col-lg-5 py-2 fs-5">Ingresar</button>
         </div>
-        <div class="col-12 text-center mt-4">
-            <button type="submit" class="btn btn-primary col-5">Ingresar</button>
-        </div>
-
     </form>
 </div>
 
